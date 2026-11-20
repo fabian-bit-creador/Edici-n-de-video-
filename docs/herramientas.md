@@ -68,16 +68,31 @@ mover el proyecto. No publicar el XML si revela rutas privadas.
 | Canva | Marca, portadas y carruseles derivados del mismo guion | Acceso y presencia de un kit de marca confirmados; no se generaron diseños |
 | Higgsfield | Recursos generativos y animaciones puntuales cuando aporten a la idea | Espacio y proyecto de medios consultados; no se consumieron generaciones |
 | Drive personal | Archivo privado de maestros, materiales y entregables | Consulta disponible; no se identificó una carpeta específica de producción de video |
-| Metricool | Programación y lectura de métricas por marca | Descubierto como opción; requiere instalar/conectar y verificar las cuentas |
+| Metricool | Programación y lectura de métricas por marca | Plugin instalado; la consulta de la marca indica que aún no tiene redes sociales vinculadas |
 
 Las conexiones de ChatGPT no se transfieren al programa local. El generador
 funciona con archivos y no contiene credenciales de esas apps. Cada integración
 automática futura debe usar autenticación propia y un contrato de datos.
 
-El [plugin de Metricool](https://chatgpt.com/plugins) puede cubrir la siguiente
-etapa de distribución y analítica. Mientras tanto, el CSV sirve como plan de
-trabajo para publicar y registrar resultados manualmente. No se configuraron
-cuentas sociales ni publicaciones.
+El plugin de Metricool ya está instalado. En la comprobación del **19 de
+noviembre de 2026**, la marca consultada devolvió que todavía no tiene ninguna
+red social vinculada. Esto impide verificar sus cuentas, métricas y horarios
+recomendados desde esta conexión. No establece el estado de otras marcas.
+
+Para completar la configuración:
+
+1. Abrir las conexiones de la marca en Metricool y vincular la red que se desea
+   usar primero. Verificar que corresponde al proyecto correcto.
+2. Volver a consultar las marcas para confirmar nombre, redes y zona horaria;
+   asociarlas con los perfiles de `config/marcas.json` sin adivinar IDs.
+3. Revisar publicaciones existentes y métricas disponibles antes de definir el
+   calendario. Los horarios recomendados requieren datos de la red conectada.
+4. Preparar una pieza revisada y definir canal, fecha y hora antes de solicitar
+   su programación. La instalación del plugin no programa publicaciones.
+
+Mientras se vincula la primera red, `publicaciones.csv` mantiene el plan
+editorial y las UTM. No es un importador nativo de Metricool. No se han
+configurado cuentas sociales ni publicaciones mediante esta revisión.
 
 ## Qué conviene posponer
 
