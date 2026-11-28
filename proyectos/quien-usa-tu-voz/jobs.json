@@ -1,0 +1,103 @@
+{
+ "drama_ads_id": "f1ec33de-3a74-4e31-9e90-8ea9d7b2a4ea",
+ "film_quote_480p": 187.16,
+ "spent": 185.66,
+ "jobs": [
+  {
+   "index": 0,
+   "what": "location:l1",
+   "job_id": "a318283f-c8d0-4f54-a684-cc6b831c975f",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261120_034922_a318283f-c8d0-4f54-a684-cc6b831c975f.png",
+   "note": "reused from the earlier film"
+  },
+  {
+   "index": 1,
+   "what": "character:c1",
+   "job_id": "0ee990ba-f498-4b38-a7c0-bac2aa2862dc",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261120_035001_0ee990ba-f498-4b38-a7c0-bac2aa2862dc.png",
+   "note": "reused"
+  },
+  {
+   "index": 2,
+   "what": "character:c2",
+   "job_id": "89535a00-9b76-4b26-9e56-00b28d590da3",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261120_035135_89535a00-9b76-4b26-9e56-00b28d590da3.png",
+   "note": "reused"
+  },
+  {
+   "index": 3,
+   "what": "prop:p1",
+   "job_id": "dd18b4a2-6cb9-421d-b4cc-9bdfb01769fe",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261120_034907_dd18b4a2-6cb9-421d-b4cc-9bdfb01769fe.png",
+   "note": "reused"
+  },
+  {
+   "index": 4,
+   "what": "prop:p2",
+   "job_id": "61f979b6-d6d9-45fa-848c-3d36b81891e9",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261120_034914_61f979b6-d6d9-45fa-848c-3d36b81891e9.png",
+   "note": "reused; clean chat screen without the old typo"
+  },
+  {
+   "index": 10,
+   "what": "clip:k1",
+   "job_id": "eb195665-d440-43c6-bfab-e4e989530d30",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261128_062447_eb195665-d440-43c6-bfab-e4e989530d30.mp4",
+   "stage_quote": 54,
+   "prompt_sha256": "8acb483abdb9c6602a398a5b68bfda6f734c086ef37e1752c6e815ff889b8bd6"
+  },
+  {
+   "index": 50,
+   "what": "score",
+   "job_id": "ca48f9d7-3074-4518-a3e1-a93042b9f167",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261128_062704_ca48f9d7-3074-4518-a3e1-a93042b9f167.mp3",
+   "stage_quote": 4.16
+  },
+  {
+   "index": 20,
+   "what": "frame-src:k1@0.4",
+   "media_id": "ae397c82-cfbd-4798-af91-1dd42ee76611"
+  },
+  {
+   "index": 21,
+   "what": "voice:c1",
+   "media_id": "74bd4af7-e15e-4414-96eb-595425b4eadb",
+   "from": "k1 5.18-9.32"
+  },
+  {
+   "index": 22,
+   "what": "voice:c2",
+   "media_id": "0d89f7e6-9877-4c8c-9801-7a3ed934f301",
+   "from": "k1 14.40-16.68 twice"
+  },
+  {
+   "index": 30,
+   "what": "plate:frame:k1@0.4",
+   "job_id": "d5052ea5-e1d7-4cdf-9c0b-1c5a71d66708",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261128_063614_d5052ea5-e1d7-4cdf-9c0b-1c5a71d66708.png",
+   "stage_quote": 1.5
+  },
+  {
+   "index": 11,
+   "what": "clip:k2",
+   "job_id": "489f5b6c-eb59-4092-b594-0945e8f6e220",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261128_064950_489f5b6c-eb59-4092-b594-0945e8f6e220.mp4",
+   "prompt_sha256": "99b960c78158f3d6e72babc9b2c101087098628160d14f7e26345fcb263b18a2"
+  },
+  {
+   "index": 12,
+   "what": "clip:k3",
+   "job_id": "11f89ab5-b69b-40e3-87cd-5d2feb49537f",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261128_064949_11f89ab5-b69b-40e3-87cd-5d2feb49537f.mp4",
+   "prompt_sha256": "34f49eeaa1681c9beb6946c583ff73c35954ad066a0d20b3758cc45f1c289cf7"
+  },
+  {
+   "index": 13,
+   "what": "clip:k4",
+   "job_id": "10990e00-9da6-4388-a40b-72cbfce3746b",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LyshSpo5qsO7t6jxJeR6G9vywY/hf_20261128_064949_10990e00-9da6-4388-a40b-72cbfce3746b.mp4",
+   "prompt_sha256": "4181c2f63f868c79741e55a2c775f1e4e7871f1a216b3a3499dd356ac0ab376f"
+  }
+ ],
+ "round2_quote": 126
+}

@@ -1,0 +1,373 @@
+{
+ "title": "¿Quién usa tu voz?",
+ "logline": "A journalist corners her ex with an audio in his voice that sinks him, and when she baits the anonymous sender, they steal her own voice.",
+ "template": "live-action",
+ "format": "dialogue",
+ "style": "Cinematic live action, camera-ready faces in soft, bright, flattering light from the scene's own sources, natural colour.",
+ "durationSeconds": 58.7,
+ "aspectRatio": "9:16",
+ "resolution": "480p",
+ "asked": {
+  "from": "The user asked to improve their earlier micro drama of these same characters, which was written and spoken in Chilean Spanish; every line stays in Chilean Spanish."
+ },
+ "screenplay": "TITLE: ¿QUIÉN USA TU VOZ?\nRuntime: ~60 s | Locations: the sidewalk outside a neighborhood café at dusk | Cast: Cata (protagonist), Tomás (her ex)\n\n— CLIP k1 (0:00–0:16.73) — l1 —\n\nHOOK (0:00)\nCata stands on the door step with her back against the closed green double door of the café, blocking it, and thrusts her black phone at arm's length in front of Tomás's face, its screen toward him, as he stops on the sidewalk and pulls his hand back from the door.\n\nCATA\nSeis años juntos y me entero por esto, Tomás.\n\nCata presses play with her thumb, and from the speaker of her phone a recorded voice note in Tomás's own voice plays while his lips stay shut.\n\nTOMÁS\nMientras hablen del beso, nadie mira los precios.\n\nFRICTION (0:13)\nTomás's brows knit and he shakes his head once, his eyes on Cata and not on the phone.\n\nTOMÁS\nEsa no es mi voz, Cata. Escúchame.\n\nCata keeps the phone raised between them, her eyes narrowed and her jaw set, and she does not move from the door.\n\n— CLIP k2 (0:16.73–0:30.73) — l1 —\n\nJOLT 1 (0:16)\nCata lowers the phone to her chest and holds Tomás's eyes.\n\nCATA\nConozco tu voz mejor que nadie.\n\nTOMÁS\nEl beso fue real. El audio, no.\n\nCata's face falls: her eyes drop to the phone in her hand, her lips press together and her breath catches once.\n\nJOLT 2 (0:26)\nCata lifts her chin and steps down off the door step toward Tomás, closer than the conversation needs, and Tomás leans back half a step toward the curb.\n\n— CLIP k3 (0:30.73–0:44.73) — l1 —\n\nTOMÁS\nCon tres segundos de audio clonan cualquier voz.\n\nCATA\nMañana lo publico igual. Con tu nombre.\n\nCata turns the phone's screen toward herself, raises it to her mouth and presses the record button with her thumb.\n\nCATA\nSé quién eres. Mañana te expongo.\n\nSPIKE (0:41)\nCata lowers the phone and presses send with her thumb, and Tomás's eyes widen, his lips part and he shakes his head once, too late.\n\n— CLIP k4 (0:44.73–0:58.70) — l1 —\n\n[INSERT: Cata's phone in her hand: a new voice note arrives in the anonymous chat, and her thumb presses its play button.]\n\nFrom the speaker of Cata's phone, a recorded voice note in Cata's own voice plays while her lips stay shut.\n\nCATA\nEl audio de Tomás lo inventé yo.\n\nCata's face drains: her mouth opens, her eyes go wide and fix on the phone, and her shoulders rise and stay up.\n\nTOMÁS\nAhora también tienen la tuya.\n\nENDING (0:52)\nIn silence, Cata holds the phone out to Tomás at chest height, its screen toward him. Tomás closes his hand around the phone, and the two of them stand side by side looking down at its screen. CUT TO BLACK.",
+ "locations": [
+  {
+   "id": "l1",
+   "description": "A present-day neighborhood café on a quiet street of Santiago, Chile, seen from its sidewalk at dusk: the café's front of old plaster and dark green painted wood runs along one side of the sidewalk, with a lit shop window full of shelves and warm lamps, a low stone door step, and at the far end of the front the closed green double door under a glowing neon sign shaped as a coffee cup; a small chalk sandwich board and a folding chair stand by the door; across the sidewalk the curb, a bare street tree, a wooden utility pole and the receding street with parked cars.",
+   "light": "Low golden dusk sun from down the street rakes along the sidewalk and the café front, the neon cup glows cool blue-white beside the door, warm lamplight fills the shop window; the faces lit warm and readable.",
+   "anchor": "the closed green double door under the glowing neon coffee-cup sign"
+  }
+ ],
+ "cast": [
+  {
+   "id": "c1",
+   "kind": "human",
+   "name": "Cata",
+   "age": 29,
+   "gender": "woman",
+   "role": "protagonist — investigative journalist, Tomás's ex-girlfriend of six years",
+   "appearance": "Latina woman with warm olive-tan skin, dark brown eyes under groomed dark brows, shoulder-length wavy black hair parted at the side, slim build, everyday makeup",
+   "wardrobe": "olive-green cotton field jacket with silver snaps and metal rings at the collar, charcoal grey V-neck tee, dark navy slim jeans, black leather ankle boots, small silver hoop earrings, a thin silver bracelet",
+   "voice": "a low, controlled mezzo with an ironic edge",
+   "faceImage": null
+  },
+  {
+   "id": "c2",
+   "kind": "human",
+   "name": "Tomás",
+   "age": 32,
+   "gender": "man",
+   "role": "ally — Cata's ex-boyfriend, the man in a viral kiss video, framed by a cloned audio",
+   "appearance": "Latino man with light olive skin, dark brown eyes, thick dark brown hair swept back with volume, a short neatly trimmed dark beard, athletic build",
+   "wardrobe": "navy blue blazer, white open-collar shirt, charcoal grey trousers, black leather lace-up shoes, a silver wristwatch",
+   "voice": "a smooth, warm baritone",
+   "faceImage": null
+  }
+ ],
+ "groups": [],
+ "props": [
+  {
+   "id": "p1",
+   "name": "Cata's phone",
+   "description": "a plain unbranded black smartphone in a clear matte case, the size of an adult's palm; at the end of the film it is in Tomás's hand, its screen showing the anonymous chat",
+   "holder": "c1",
+   "sheetFrom": null
+  },
+  {
+   "id": "p2",
+   "name": "the anonymous chat",
+   "description": "the picture on the screen of Cata's phone: a dark messaging screen with a grey blank avatar at the top, grey placeholder message bubbles and one voice-note bubble with a white round play button and a white waveform; at the end of the film a new voice-note bubble sits at its bottom",
+   "holder": "c1",
+   "sheetFrom": null
+  }
+ ],
+ "clips": [
+  {
+   "id": "k1",
+   "start": 0,
+   "end": 16.73,
+   "location": "l1",
+   "make": "fresh",
+   "images": [
+    "l1",
+    "c1",
+    "c2",
+    "p1",
+    "p2"
+   ],
+   "videos": [],
+   "voices": [],
+   "positions": "Cata stands on the low stone door step with her back against the closed green double door under the neon coffee-cup sign; Tomás stands on the sidewalk one arm's length in front of her, between her and the curb, facing the door.",
+   "stateIn": "Cata stands on the door step, her back to the closed green double door, holding her phone up at arm's length toward Tomás's face; Tomás stands on the sidewalk facing her and the door, his right hand pulled back from the door, empty-handed.",
+   "stateOut": "Cata still stands on the door step against the closed green door, the phone raised between them; Tomás stands on the sidewalk facing her, empty-handed.",
+   "generated": 18.04,
+   "kept": {
+    "from": 0,
+    "to": 16.73
+   },
+   "shots": [
+    {
+     "from": 0,
+     "to": 3.92,
+     "framing": "medium two-shot on Cata and Tomás along the café front, the view of @Image1"
+    },
+    {
+     "from": 3.92,
+     "to": 9.29,
+     "framing": "close shot over Tomás's shoulder on Cata, the view of @Image1 toward the door"
+    },
+    {
+     "from": 9.29,
+     "to": 13.33,
+     "framing": "close shot over Cata's shoulder on Tomás, the view of @Image1 toward the street"
+    },
+    {
+     "from": 13.33,
+     "to": 16.75,
+     "framing": "close shot on Tomás, the view of @Image1 toward the street"
+    },
+    {
+     "from": 16.75,
+     "to": 18.04,
+     "framing": "close shot over Tomás's shoulder on Cata, the view of @Image1 toward the door"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "start": 16.73,
+   "end": 30.73,
+   "location": "l1",
+   "make": "fresh",
+   "images": [
+    "frame:k1@0.4",
+    "l1",
+    "c1",
+    "c2",
+    "p1"
+   ],
+   "videos": [],
+   "voices": [
+    "c1",
+    "c2"
+   ],
+   "positions": "Cata stands on the low stone door step with her back to the closed green double door under the neon coffee-cup sign; Tomás stands on the sidewalk one arm's length in front of her, between her and the curb.",
+   "stateIn": "Cata stands on the door step, her back to the closed green door, holding her phone at chest height; Tomás stands on the sidewalk facing her, empty-handed.",
+   "stateOut": "Cata stands on the sidewalk just below the door step, close in front of Tomás, the phone in her right hand at her chest; Tomás stands on the sidewalk half a step nearer the curb, facing her, empty-handed.",
+   "generated": 14.04,
+   "kept": {
+    "from": 0,
+    "to": 14.0
+   },
+   "shots": [
+    {
+     "from": 0,
+     "to": 3.96,
+     "framing": "medium two-shot on Cata and Tomás along the café front, the view of @Image1"
+    },
+    {
+     "from": 3.96,
+     "to": 7.08,
+     "framing": "close shot over Cata's shoulder on Tomás, toward the street"
+    },
+    {
+     "from": 7.08,
+     "to": 10.04,
+     "framing": "close shot on Cata, toward the door"
+    },
+    {
+     "from": 10.04,
+     "to": 14.04,
+     "framing": "medium two-shot on Cata and Tomás along the café front, the view of @Image1"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "start": 30.73,
+   "end": 44.73,
+   "location": "l1",
+   "make": "fresh",
+   "images": [
+    "frame:k1@0.4",
+    "l1",
+    "c1",
+    "c2",
+    "p1"
+   ],
+   "videos": [],
+   "voices": [
+    "c1",
+    "c2"
+   ],
+   "positions": "Cata stands on the sidewalk just below the door step, close in front of the closed green double door under the neon coffee-cup sign; Tomás stands on the sidewalk facing her, half a step nearer the curb.",
+   "stateIn": "Cata stands on the sidewalk just below the door step, close in front of Tomás, the phone in her right hand at her chest; Tomás stands facing her, empty-handed.",
+   "stateOut": "Cata stands on the sidewalk below the door step, the phone lowered in her right hand at her chest, the voice note sent; Tomás stands facing her, empty-handed.",
+   "generated": 14.04,
+   "kept": {
+    "from": 0,
+    "to": 14.0
+   },
+   "shots": [
+    {
+     "from": 0,
+     "to": 3.58,
+     "framing": "close shot over Cata's shoulder on Tomás, toward the street"
+    },
+    {
+     "from": 3.58,
+     "to": 6.67,
+     "framing": "close shot over Tomás's shoulder on Cata, toward the door"
+    },
+    {
+     "from": 6.67,
+     "to": 10.54,
+     "framing": "medium close shot on Cata, toward the door"
+    },
+    {
+     "from": 10.54,
+     "to": 14.04,
+     "framing": "close shot over Cata's shoulder on Tomás, toward the street"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "start": 44.73,
+   "end": 58.7,
+   "location": "l1",
+   "make": "fresh",
+   "images": [
+    "frame:k1@0.4",
+    "l1",
+    "c1",
+    "c2",
+    "p1",
+    "p2"
+   ],
+   "videos": [],
+   "voices": [
+    "c1",
+    "c2"
+   ],
+   "positions": "Cata stands on the sidewalk just below the door step, in front of the closed green double door under the neon coffee-cup sign; Tomás stands on the sidewalk facing her, half a step nearer the curb.",
+   "stateIn": "Cata stands on the sidewalk below the door step, the phone in her right hand at her chest; Tomás stands facing her, empty-handed.",
+   "stateOut": "Cata stands on the sidewalk in front of the door step, empty-handed, looking down at the phone. Tomás stands at her left side, holding the phone at chest height and looking down at its screen.",
+   "generated": 14.04,
+   "kept": {
+    "from": 0,
+    "to": 13.97
+   },
+   "shots": [
+    {
+     "from": 0,
+     "to": 2.92,
+     "framing": "insert on Cata's phone in her hand"
+    },
+    {
+     "from": 2.92,
+     "to": 5.17,
+     "framing": "close shot on Cata, toward the door"
+    },
+    {
+     "from": 5.17,
+     "to": 7.875,
+     "framing": "close shot over Cata's shoulder on Tomás, toward the street"
+    },
+    {
+     "from": 7.875,
+     "to": 10.79,
+     "framing": "medium shot over Tomás's shoulder on Cata, toward the door"
+    },
+    {
+     "from": 10.79,
+     "to": 14.04,
+     "framing": "medium two-shot on Cata and Tomás along the café front, the view of @Image1"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "clip": "k1",
+   "speaker": "c1",
+   "to": "c2",
+   "startSeconds": 5.28,
+   "delivery": "quiet and cutting, in her low controlled mezzo",
+   "text": "Seis años juntos y me entero por esto, Tomás.",
+   "kind": "dialogue",
+   "endSeconds": 9.12
+  },
+  {
+   "clip": "k1",
+   "speaker": "c2",
+   "to": "c1",
+   "startSeconds": 10.38,
+   "delivery": "a recorded voice note playing from the speaker of Cata's phone, flat and cold, in his smooth warm baritone; Tomás's own lips stay shut",
+   "text": "Mientras hablen del beso, nadie mira los precios.",
+   "kind": "dialogue",
+   "endSeconds": 13.06
+  },
+  {
+   "clip": "k1",
+   "speaker": "c2",
+   "to": "c1",
+   "startSeconds": 14.5,
+   "delivery": "low and steady, in his smooth warm baritone",
+   "text": "Esa no es mi voz, Cata. Escúchame.",
+   "kind": "dialogue",
+   "endSeconds": 16.48
+  },
+  {
+   "clip": "k2",
+   "speaker": "c1",
+   "to": "c2",
+   "startSeconds": 18.77,
+   "delivery": "quiet and cutting, in her low controlled mezzo",
+   "text": "Conozco tu voz mejor que nadie.",
+   "kind": "dialogue",
+   "endSeconds": 20.47
+  },
+  {
+   "clip": "k2",
+   "speaker": "c2",
+   "to": "c1",
+   "startSeconds": 21.45,
+   "delivery": "plain and honest, in his smooth warm baritone",
+   "text": "El beso fue real. El audio, no.",
+   "kind": "dialogue",
+   "endSeconds": 23.77
+  },
+  {
+   "clip": "k3",
+   "speaker": "c2",
+   "to": "c1",
+   "startSeconds": 30.83,
+   "delivery": "urgent and low, in his smooth warm baritone",
+   "text": "Con tres segundos de audio clonan cualquier voz.",
+   "kind": "dialogue",
+   "endSeconds": 34.13
+  },
+  {
+   "clip": "k3",
+   "speaker": "c1",
+   "to": "c2",
+   "startSeconds": 34.79,
+   "delivery": "defiant, in her low controlled mezzo",
+   "text": "Mañana lo publico igual. Con tu nombre.",
+   "kind": "dialogue",
+   "endSeconds": 37.33
+  },
+  {
+   "clip": "k3",
+   "speaker": "c1",
+   "to": null,
+   "startSeconds": 39.15,
+   "delivery": "into the phone held at her mouth, hard and slow, in her low controlled mezzo",
+   "text": "Sé quién eres. Mañana te expongo.",
+   "kind": "dialogue",
+   "endSeconds": 41.25
+  },
+  {
+   "clip": "k4",
+   "speaker": "c1",
+   "to": null,
+   "startSeconds": 46.09,
+   "delivery": "a recorded voice note playing from the speaker of Cata's phone, flat and calm, in her low controlled mezzo; Cata's own lips stay shut",
+   "text": "El audio de Tomás lo inventé yo.",
+   "kind": "dialogue",
+   "endSeconds": 48.35
+  },
+  {
+   "clip": "k4",
+   "speaker": "c2",
+   "to": "c1",
+   "startSeconds": 50.43,
+   "delivery": "quiet and grave, in his smooth warm baritone",
+   "text": "Ahora también tienen la tuya.",
+   "kind": "dialogue",
+   "endSeconds": 52.53
+  }
+ ]
+}
