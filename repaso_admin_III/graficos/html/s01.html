@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="stage">
+ <div class="row" style="height:250px">
+  <div class="card" id="m1" style="flex:1;border-top:12px solid var(--azul)"><h3 class="c-azul">Misión</h3><p>Qué hace hoy la empresa y para quién.</p></div>
+  <div class="card" id="m2" style="flex:1;border-top:12px solid var(--verde)"><h3 class="c-verde">Visión</h3><p>Lo que quiere llegar a ser.</p></div>
+  <div class="card" id="m3" style="flex:1;border-top:12px solid var(--naranjo)"><h3 class="c-naranjo">Valores</h3><p>Guían cómo trabaja la empresa.</p></div>
+ </div>
+ <div class="card" id="vc" style="margin-top:40px;display:flex;align-items:center;gap:36px;padding:34px 44px">
+   <div style="font-size:34px;font-weight:800;color:var(--tinta)">Un valor se demuestra con una <span class="c-naranjo">conducta</span></div>
+ </div>
+ <div class="row" id="ej" style="margin-top:28px;align-items:center">
+   <div class="pill bg-naranjo" id="ej1" style="font-size:34px;padding:16px 34px">Transparencia</div>
+   <svg id="ej2" width="90" height="40"><path d="M0 20h70m-16-14 16 14-16 14" stroke="#fff" stroke-width="6" fill="none"/></svg>
+   <div class="card" id="ej3" style="padding:20px 34px;font-size:32px;font-weight:700">Informar el origen de cada material</div>
+ </div>
+</div>
+
+<script>const F=[0.8, 3.566, 6.964, 9.972, 12.543, 16.594];const D=21.933333333333334;const G0=15.0;const TOTAL=469.50000000000006;const CAP=1;const CAPNAME="Procesos Administrativos";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=3.266;</script>
+<script src="../base.js"></script>
+<script>
+chapterCard(1, 'Procesos Administrativos', .15, F[1] - .35);
+fadeIn('#scrim', F[1] - .3); inUp('#m1', F[1]); inUp('#m2', F[2]); inUp('#m3', F[3]);
+inUp('#vc', F[4]); pop('#ej1', F[5] + .9); fadeIn('#ej2', F[5] + 1.4); inLeft('#ej3', F[5] + 2.2);
+
+globalLayer(); window.READY = true;</script></body></html>

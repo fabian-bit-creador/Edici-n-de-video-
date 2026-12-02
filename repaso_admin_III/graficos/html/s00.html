@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(10,16,38,.78) 0%,rgba(10,16,38,.55) 45%,rgba(10,16,38,0) 75%)" id="grad"></div>
+<div class="abs" id="logos" style="left:120px;top:110px;display:flex;align-items:center;gap:26px;background:#fff;border-radius:22px;padding:14px 30px;box-shadow:0 12px 40px rgba(0,0,0,.35)">
+  <img src="../../logos/belen.png" style="height:92px"><div style="width:2px;height:70px;background:#d6dcec"></div><img src="../../logos/tp.png" style="height:92px">
+</div>
+<div class="abs" style="left:120px;top:300px;width:1100px">
+  <div id="t1" style="font-size:40px;font-weight:600;color:#f2b277;letter-spacing:2px;text-transform:uppercase">Repaso de contenidos</div>
+  <div id="t2" style="font-size:96px;font-weight:800;color:#fff;line-height:1.02;letter-spacing:-2px;margin-top:10px;text-shadow:0 4px 24px rgba(0,0,0,.4)">Administración<br>III medio</div>
+  <div id="t3" style="margin-top:26px;font-size:30px;color:#dfe6fa;font-weight:500">Contenidos trabajados en los ABP del año</div>
+</div>
+<div class="abs card" id="rs" style="left:120px;top:690px;width:900px;display:flex;align-items:center;gap:26px;padding:24px 30px">
+  <svg width="86" height="86" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#1f9d55"/>
+<g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M43 26 L50 16 L57 26"/><path d="M50 16 C66 18 76 30 78 44"/>
+<path d="M84 56 L78 66 L70 58"/><path d="M78 66 C70 80 54 86 40 82"/>
+<path d="M30 80 L22 72 L32 66"/><path d="M22 72 C16 58 20 42 30 32"/></g></svg>
+  <div><div style="font-size:40px;font-weight:800;color:#18213d">Rumbo Sur SpA</div>
+  <div style="font-size:27px;color:#3c4664;font-weight:500;margin-top:4px">Pyme chilena que fabrica mochilas con material reciclado</div></div>
+</div>
+
+<script>const F=[0.7, 1.692, 7.4, 13.72];const D=15.0;const G0=0.0;const TOTAL=469.50000000000006;const CAP=0;const CAPNAME="";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=null;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#grad', .1, .8); inUp('#logos', .3); inUp('#t1', .6); inUp('#t2', .85, .8); inUp('#t3', 1.3);
+inUp('#rs', F[2] + .2);
+fadeOut(['#grad','#logos','#t1','#t2','#t3','#rs'].join(','), D - .7, .6);
+
+globalLayer(); window.READY = true;</script></body></html>

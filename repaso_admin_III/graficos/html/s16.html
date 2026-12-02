@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:100px;font-size:48px">Estado de Resultados <span style="font-weight:600;color:#f2b277">(NIC 1)</span></div>
+<div class="abs" id="axis" style="left:100px;top:760px;width:1720px;height:5px;background:rgba(255,255,255,.8)"></div>
+<div class="abs" id="w0" style="left:120px;top:295.0px;width:170px;height:465.0px;background:#3d5aa8;border-radius:10px 10px 4px 4px;transform-origin:bottom"></div>
+<div class="abs num" id="wv0" style="left:80px;top:245.0px;width:250px;text-align:center;font-size:27px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)"><span id="wn0"></span></div>
+<div class="abs" id="wl0" style="left:80px;top:774px;width:250px;text-align:center;font-size:24px;font-weight:700;color:#fff;line-height:1.15">Ventas</div><div class="abs" id="w1" style="left:365px;top:295.0px;width:170px;height:279.0px;background:#e07b24;border-radius:10px 10px 4px 4px;transform-origin:top"></div>
+<div class="abs num" id="wv1" style="left:325px;top:245.0px;width:250px;text-align:center;font-size:27px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)">−<span id="wn1"></span></div>
+<div class="abs" id="wl1" style="left:325px;top:774px;width:250px;text-align:center;font-size:24px;font-weight:700;color:#fff;line-height:1.15">Costo de ventas</div><div class="abs" id="w2" style="left:610px;top:574.0px;width:170px;height:186.0px;background:#3d5aa8;border-radius:10px 10px 4px 4px;transform-origin:bottom"></div>
+<div class="abs num" id="wv2" style="left:570px;top:524.0px;width:250px;text-align:center;font-size:27px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)"><span id="wn2"></span></div>
+<div class="abs" id="wl2" style="left:570px;top:774px;width:250px;text-align:center;font-size:24px;font-weight:700;color:#fff;line-height:1.15">Margen bruto</div><div class="abs" id="w3" style="left:855px;top:574.0px;width:170px;height:77.5px;background:#e07b24;border-radius:10px 10px 4px 4px;transform-origin:top"></div>
+<div class="abs num" id="wv3" style="left:815px;top:524.0px;width:250px;text-align:center;font-size:27px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)">−<span id="wn3"></span></div>
+<div class="abs" id="wl3" style="left:815px;top:774px;width:250px;text-align:center;font-size:24px;font-weight:700;color:#fff;line-height:1.15">Gastos</div><div class="abs" id="w4" style="left:1100px;top:651.5px;width:170px;height:108.5px;background:#3d5aa8;border-radius:10px 10px 4px 4px;transform-origin:bottom"></div>
+<div class="abs num" id="wv4" style="left:1060px;top:601.5px;width:250px;text-align:center;font-size:27px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)"><span id="wn4"></span></div>
+<div class="abs" id="wl4" style="left:1060px;top:774px;width:250px;text-align:center;font-size:24px;font-weight:700;color:#fff;line-height:1.15">Utilidad antes de impuesto</div><div class="abs" id="w5" style="left:1345px;top:651.5px;width:170px;height:29.294999999999998px;background:#e07b24;border-radius:10px 10px 4px 4px;transform-origin:top"></div>
+<div class="abs num" id="wv5" style="left:1305px;top:601.5px;width:250px;text-align:center;font-size:27px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)">−<span id="wn5"></span></div>
+<div class="abs" id="wl5" style="left:1305px;top:774px;width:250px;text-align:center;font-size:24px;font-weight:700;color:#fff;line-height:1.15">Impuesto (27 %)</div><div class="abs" id="w6" style="left:1590px;top:680.795px;width:170px;height:79.205px;background:#1f9d55;border-radius:10px 10px 4px 4px;transform-origin:bottom"></div>
+<div class="abs num" id="wv6" style="left:1550px;top:630.795px;width:250px;text-align:center;font-size:27px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6)"><span id="wn6"></span></div>
+<div class="abs" id="wl6" style="left:1550px;top:774px;width:250px;text-align:center;font-size:24px;font-weight:700;color:#fff;line-height:1.15">Utilidad neta</div>
+
+<script>const F=[0.15, 4.32, 12.072, 17.306];const D=25.666666666666668;const G0=324.4333;const TOTAL=469.50000000000006;const CAP=4;const CAPNAME="Estados financieros";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=1.35;</script>
+<script src="../base.js"></script>
+<script>fadeIn('#scrim', B); inUp('#ti', B); fadeIn('#axis', B + .4);
+growY('#w0', F[1]+0.3, .8); fadeIn('#wv0', F[1]+0.3+.2); fadeIn('#wl0', F[1]+0.3); counter('#wn0', F[1]+0.3+.2, .8, 30000000);
+growY('#w1', F[1]+2.4, .8); fadeIn('#wv1', F[1]+2.4+.2); fadeIn('#wl1', F[1]+2.4); counter('#wn1', F[1]+2.4+.2, .8, 18000000);
+growY('#w2', F[1]+5.2, .8); fadeIn('#wv2', F[1]+5.2+.2); fadeIn('#wl2', F[1]+5.2); counter('#wn2', F[1]+5.2+.2, .8, 12000000);
+growY('#w3', F[2]+0.4, .8); fadeIn('#wv3', F[2]+0.4+.2); fadeIn('#wl3', F[2]+0.4); counter('#wn3', F[2]+0.4+.2, .8, 5000000);
+growY('#w4', F[2]+2.6, .8); fadeIn('#wv4', F[2]+2.6+.2); fadeIn('#wl4', F[2]+2.6); counter('#wn4', F[2]+2.6+.2, .8, 7000000);
+growY('#w5', F[3]+1.2, .8); fadeIn('#wv5', F[3]+1.2+.2); fadeIn('#wl5', F[3]+1.2); counter('#wn5', F[3]+1.2+.2, .8, 1890000);
+growY('#w6', F[3]+5.0, .8); fadeIn('#wv6', F[3]+5.0+.2); fadeIn('#wl6', F[3]+5.0); counter('#wn6', F[3]+5.0+.2, .8, 5110000);
+
+globalLayer(); window.READY = true;</script></body></html>

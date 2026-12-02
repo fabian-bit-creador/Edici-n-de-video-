@@ -3,3 +3,12 @@ repaso_admin_III/audio/
 repaso_admin_III/clips/
 repaso_admin_III/keyframes/
 repaso_admin_III/render/
+repaso_admin_III/graficos/frames/
+repaso_admin_III/graficos/stills/
+repaso_admin_III/graficos/stills2/
+repaso_admin_III/clips/*.mp4
+repaso_admin_III/clips/qc/
+repaso_admin_III/keyframes/*.png
+repaso_admin_III/keyframes/*.jpg
+repaso_admin_III/keyframes/cast/
+repaso_admin_III/entrega/*.mp4

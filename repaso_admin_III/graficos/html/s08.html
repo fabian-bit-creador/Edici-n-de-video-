@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:120px">Conversión de divisas en 3 pasos</div>
+<div class="abs row" style="left:110px;right:110px;top:250px;gap:30px">
+ <div class="card" id="p0" style="flex:1;height:300px;border-top:12px solid #3d5aa8">
+   <div style="width:74px;height:74px;border-radius:50%;background:#3d5aa8;color:#fff;font-size:42px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:18px">1</div>
+   <div style="font-size:34px;font-weight:800;line-height:1.2">Identificar el monto en moneda extranjera</div><div style="font-size:30px;color:#3d5aa8;font-weight:800;margin-top:12px">USD</div></div><div class="card" id="p1" style="flex:1;height:300px;border-top:12px solid #e07b24">
+   <div style="width:74px;height:74px;border-radius:50%;background:#e07b24;color:#fff;font-size:42px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:18px">2</div>
+   <div style="font-size:34px;font-weight:800;line-height:1.2">Consultar el tipo de cambio vigente</div><div style="font-size:30px;color:#e07b24;font-weight:800;margin-top:12px">$ por dólar</div></div><div class="card" id="p2" style="flex:1;height:300px;border-top:12px solid #1f9d55">
+   <div style="width:74px;height:74px;border-radius:50%;background:#1f9d55;color:#fff;font-size:42px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:18px">3</div>
+   <div style="font-size:34px;font-weight:800;line-height:1.2">Multiplicar monto × tipo de cambio</div><div style="font-size:30px;color:#1f9d55;font-weight:800;margin-top:12px">= valor en pesos</div></div>
+</div>
+<div class="abs card" id="bc" style="left:110px;right:110px;top:610px;display:flex;align-items:center;gap:30px;background:#24386f">
+  <div class="pill bg-naranjo" style="font-size:28px">Regula</div>
+  <div style="font-size:31px;color:#fff;font-weight:600;line-height:1.3"><b>Banco Central de Chile</b> · Ley 18.840 y Compendio de Normas de Cambios Internacionales</div></div>
+
+<script>const F=[0.15, 10.761];const D=18.4;const G0=156.9;const TOTAL=469.50000000000006;const CAP=2;const CAPNAME="Importación";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=2.95;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#ti', B);
+inUp('#p0', F[0] + 3.2); inUp('#p1', F[0] + 5.6); inUp('#p2', F[0] + 7.4);
+inUp('#bc', F[1] + .2);
+
+globalLayer(); window.READY = true;</script></body></html>

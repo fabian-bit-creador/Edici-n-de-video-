@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs row" style="left:110px;right:110px;top:110px;gap:20px">
+ <div class="card sm" id="sm0" style="flex:1;text-align:center;padding:16px 10px"><div style="font-size:64px;font-weight:800;color:#3d5aa8">S</div><div style="font-size:24px;font-weight:600;color:#3c4664">Específico</div></div><div class="card sm" id="sm1" style="flex:1;text-align:center;padding:16px 10px"><div style="font-size:64px;font-weight:800;color:#1f9d55">M</div><div style="font-size:24px;font-weight:600;color:#3c4664">Medible</div></div><div class="card sm" id="sm2" style="flex:1;text-align:center;padding:16px 10px"><div style="font-size:64px;font-weight:800;color:#e07b24">A</div><div style="font-size:24px;font-weight:600;color:#3c4664">Alcanzable</div></div><div class="card sm" id="sm3" style="flex:1;text-align:center;padding:16px 10px"><div style="font-size:64px;font-weight:800;color:#3d5aa8">R</div><div style="font-size:24px;font-weight:600;color:#3c4664">Relevante</div></div><div class="card sm" id="sm4" style="flex:1;text-align:center;padding:16px 10px"><div style="font-size:64px;font-weight:800;color:#1f9d55">T</div><div style="font-size:24px;font-weight:600;color:#3c4664">Con plazo</div></div>
+</div>
+<div class="abs" id="kpi" style="left:110px;top:310px;display:flex;gap:18px">
+  <div class="pill bg-azul">KPI = indicador</div><div class="pill bg-verde">+ meta</div></div>
+<div class="abs" style="left:110px;right:110px;top:390px">
+<table class="t" id="tb"><tr><th style="width:15%">Plazo</th><th style="width:37%">Objetivo SMART</th><th style="width:28%">KPI</th><th style="width:20%">Meta</th></tr>
+<tr id="r1"><td><b class="c-azul">Corto plazo</b></td><td>Capacitar al 100 % del personal antes del 30 de marzo</td><td>% del personal capacitado</td><td><b>100 %</b> al 30 de marzo</td></tr>
+<tr id="r2"><td><b class="c-verde">Largo plazo</b></td><td>Aumentar en 20 % las ventas de la línea reciclada durante 2027</td><td>Variación % de las ventas de la línea reciclada</td><td><b>+20 %</b> en 2027</td></tr></table></div>
+
+<script>const F=[0.15, 7.689, 10.895, 17.545];const D=24.0;const G0=73.5333;const TOTAL=469.50000000000006;const CAP=1;const CAPNAME="Procesos Administrativos";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=2.15;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B);
+[0,1,2,3,4].forEach(i => pop('#sm' + i, F[0] + 2.2 + i * .85));
+inUp('#kpi', F[1] + .3);
+fadeIn('#tb', F[2] - .2); A('#tb tr:first-child', [{opacity:0},{opacity:1}], F[2] - .2, .4);
+inLeft('#r1', F[2] + .2); inLeft('#r2', F[3] + .2);
+
+globalLayer(); window.READY = true;</script></body></html>

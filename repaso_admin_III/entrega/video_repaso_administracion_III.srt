@@ -1,0 +1,549 @@
+1
+00:00:00,700 --> 00:00:01,672
+¡Hola, queridos!
+
+2
+00:00:01,692 --> 00:00:04,457
+Bienvenidos a este repaso
+de los contenidos que
+
+3
+00:00:04,477 --> 00:00:07,380
+trabajamos este año en
+los ABP de Administración.
+
+4
+00:00:07,400 --> 00:00:09,284
+Nos acompaña Rumbo Sur SpA,
+
+5
+00:00:09,304 --> 00:00:13,605
+una pyme chilena que fabrica
+mochilas con material reciclado.
+
+6
+00:00:13,720 --> 00:00:14,720
+¡Vamos!
+
+7
+00:00:15,800 --> 00:00:18,363
+Partimos con los Procesos Administrativos.
+
+8
+00:00:18,566 --> 00:00:21,879
+La misión dice qué hace hoy
+la empresa y para quién.
+
+9
+00:00:21,964 --> 00:00:24,952
+La visión describe lo que quiere llegar a ser.
+
+10
+00:00:24,972 --> 00:00:27,523
+Y los valores guían cómo trabaja.
+
+11
+00:00:27,543 --> 00:00:31,461
+Ojo, queridos: un valor se
+demuestra con una conducta.
+
+12
+00:00:31,594 --> 00:00:36,755
+Por ejemplo, en Rumbo Sur, la transparencia
+es informar el origen de cada material.
+
+13
+00:00:37,083 --> 00:00:41,605
+Rumbo Sur se organiza en 4 áreas
+funcionales: Gestión de Personas,
+
+14
+00:00:41,625 --> 00:00:46,029
+Administración y Finanzas,
+Operaciones y Logística, y Marketing.
+
+15
+00:00:46,276 --> 00:00:50,195
+Si cada área trabaja por su cuenta,
+hablamos de trabajo en silos:
+
+16
+00:00:50,215 --> 00:00:53,002
+se duplican esfuerzos y se pierde información.
+
+17
+00:00:53,067 --> 00:00:58,055
+Lo contrario es la alineación: todas
+empujan hacia los mismos objetivos.
+
+18
+00:00:58,350 --> 00:01:00,373
+¿Cómo se escribe una actividad?
+
+19
+00:01:00,393 --> 00:01:05,146
+Verbo de acción, más lo que se hará,
+más un resultado esperado comprobable.
+
+20
+00:01:05,166 --> 00:01:09,369
+Por ejemplo: «Capacitar al equipo
+de costura en telas recicladas,
+
+21
+00:01:09,389 --> 00:01:13,417
+logrando que cada persona
+confeccione una mochila sin fallas».
+
+22
+00:01:13,683 --> 00:01:17,290
+Los objetivos deben ser SMART: específicos,
+
+23
+00:01:17,310 --> 00:01:21,190
+medibles, alcanzables, relevantes y con plazo.
+
+24
+00:01:21,222 --> 00:01:24,408
+Cada uno lleva un KPI,
+o indicador, y una meta.
+
+25
+00:01:24,428 --> 00:01:30,797
+De corto plazo: capacitar al 100 %
+del personal antes del 30 de marzo.
+
+26
+00:01:31,078 --> 00:01:37,351
+De largo plazo: aumentar en un 20 % las
+ventas de la línea reciclada durante 2027.
+
+27
+00:01:37,683 --> 00:01:40,778
+Luego, la estrategia se
+programa en actividades.
+
+28
+00:01:40,798 --> 00:01:44,445
+Cada una con responsable,
+fechas de inicio y término,
+
+29
+00:01:44,465 --> 00:01:46,609
+recursos e indicador de avance.
+
+30
+00:01:46,629 --> 00:01:48,629
+Y se dibuja en una carta Gantt:
+
+31
+00:01:48,649 --> 00:01:53,274
+cada barra muestra cuánto dura una
+actividad y cuáles ocurren a la vez.
+
+32
+00:01:54,267 --> 00:01:56,697
+Segundo tema: Importación.
+
+33
+00:01:56,887 --> 00:02:01,713
+Rumbo Sur importa tela reciclada,
+y toda importación tiene 4 etapas:
+
+34
+00:02:01,733 --> 00:02:05,063
+negociación y compra,
+transporte internacional,
+
+35
+00:02:05,083 --> 00:02:08,005
+despacho en Aduanas, y recepción y venta.
+
+36
+00:02:08,317 --> 00:02:11,628
+La factura comercial la emite
+el proveedor en la compra,
+
+37
+00:02:11,648 --> 00:02:14,028
+y acredita qué se vendió y a qué precio.
+
+38
+00:02:14,048 --> 00:02:17,335
+El Bill of Lading lo emite
+la naviera en el transporte:
+
+39
+00:02:17,355 --> 00:02:20,543
+es el contrato de transporte
+y comprueba el embarque.
+
+40
+00:02:20,624 --> 00:02:25,345
+La póliza de seguro, de la aseguradora,
+protege la carga durante el viaje.
+
+41
+00:02:25,410 --> 00:02:29,489
+El certificado de origen acredita
+dónde se fabricó la mercancía.
+
+42
+00:02:29,583 --> 00:02:32,836
+Y en el despacho, el agente
+de aduana presenta la DIN,
+
+43
+00:02:32,856 --> 00:02:36,735
+la Declaración de Ingreso, ante
+el Servicio Nacional de Aduanas.
+
+44
+00:02:37,050 --> 00:02:40,477
+Para pagar al proveedor
+convertimos divisas en 3 pasos:
+
+45
+00:02:40,497 --> 00:02:43,109
+identificar el monto en moneda extranjera,
+
+46
+00:02:43,129 --> 00:02:47,641
+consultar el tipo de cambio, y
+multiplicar ambos para obtener los pesos.
+
+47
+00:02:47,661 --> 00:02:50,031
+Esto lo regula el Banco Central,
+
+48
+00:02:50,051 --> 00:02:55,280
+con la Ley 18.840 y el Compendio de
+Normas de Cambios Internacionales.
+
+49
+00:02:55,450 --> 00:02:56,747
+Ahora, FOB y CIF.
+
+50
+00:02:56,767 --> 00:02:57,363
+En ambos,
+
+51
+00:02:57,383 --> 00:03:02,928
+el riesgo pasa al comprador cuando la
+carga queda a bordo en el puerto de origen.
+
+52
+00:03:02,948 --> 00:03:05,313
+La diferencia es quién paga: en FOB,
+
+53
+00:03:05,333 --> 00:03:08,625
+el comprador contrata y
+paga el flete y el seguro;
+
+54
+00:03:08,645 --> 00:03:12,354
+en CIF, los paga el vendedor
+hasta el puerto de destino.
+
+55
+00:03:12,717 --> 00:03:13,736
+Calculemos.
+
+56
+00:03:13,874 --> 00:03:16,624
+Ex fábrica, USD 10.000, más flete, USD 800,
+
+57
+00:03:16,644 --> 00:03:19,414
+y seguro, USD 200: valor CIF de USD 11.000.
+
+58
+00:03:19,434 --> 00:03:28,013
+Por un tipo de cambio de $900, la
+base imponible es de $9.900.000.
+
+59
+00:03:28,033 --> 00:03:32,718
+El ad valorem, del 6 %, suma $594.000.
+
+60
+00:03:32,738 --> 00:03:38,505
+Así, el costo total de
+importación es de $10.494.000.
+
+61
+00:03:38,525 --> 00:03:43,943
+Y el IVA de importación, 19
+% sobre CIF + ad valorem,
+
+62
+00:03:43,963 --> 00:03:48,992
+es de $1.993.860, que se
+usa como crédito fiscal.
+
+63
+00:03:50,000 --> 00:03:53,560
+Tercer tema: IVA, libros y centralización.
+
+64
+00:03:53,930 --> 00:03:58,282
+Toda cuenta tiene un Debe, a la
+izquierda, y un Haber, a la derecha.
+
+65
+00:03:58,302 --> 00:04:03,039
+Según el DL 825, el IVA de
+las compras es crédito fiscal,
+
+66
+00:04:03,059 --> 00:04:08,234
+un activo; y el IVA de las ventas
+es débito fiscal, un pasivo.
+
+67
+00:04:08,550 --> 00:04:11,232
+En los libros de compras y ventas,
+
+68
+00:04:11,252 --> 00:04:15,623
+el IVA es el neto × 19 %, y
+el total, el neto + el IVA.
+
+69
+00:04:15,643 --> 00:04:22,859
+Un neto de $1.000.000 da un IVA de
+$190.000 y un total de $1.190.000.
+
+70
+00:04:22,879 --> 00:04:28,584
+Ojo: la boleta de honorarios y las compras
+con boleta no van al libro de compras.
+
+71
+00:04:28,850 --> 00:04:34,404
+Al cierre del mes: débito,
+$400.000; crédito, $300.000.
+
+72
+00:04:34,590 --> 00:04:39,970
+La diferencia, $100.000, es IVA por
+pagar, y se declara en el Formulario 29.
+
+73
+00:04:39,990 --> 00:04:43,936
+Si el crédito fuera mayor, el
+remanente pasa al mes siguiente.
+
+74
+00:04:44,283 --> 00:04:48,684
+En el asiento de centralización,
+el IVA débito fiscal va al Debe;
+
+75
+00:04:48,704 --> 00:04:51,745
+el crédito fiscal, al Haber; y la diferencia,
+
+76
+00:04:51,765 --> 00:04:54,417
+al Haber como IVA por pagar, un pasivo.
+
+77
+00:04:54,438 --> 00:04:59,236
+$400.000 en el Debe, $400.000
+en el Haber: asiento cuadrado.
+
+78
+00:04:59,256 --> 00:05:04,720
+Si hubiera remanente, iría al Debe como
+remanente de IVA crédito fiscal, un activo.
+
+79
+00:05:05,700 --> 00:05:08,487
+Cuarto tema: Estados financieros.
+
+80
+00:05:08,694 --> 00:05:13,416
+La base es la ecuación contable:
+activo = pasivo + patrimonio.
+
+81
+00:05:13,436 --> 00:05:16,115
+Lo que la empresa tiene es igual a lo que debe
+
+82
+00:05:16,135 --> 00:05:18,776
+a terceros más lo que pertenece a los dueños.
+
+83
+00:05:18,796 --> 00:05:21,491
+Y se separan en corrientes, de hasta 1 año,
+
+84
+00:05:21,511 --> 00:05:24,290
+y no corrientes, como las máquinas de coser.
+
+85
+00:05:24,583 --> 00:05:28,733
+El Estado de Resultados, según
+la NIC 1, se lee en cascada.
+
+86
+00:05:28,753 --> 00:05:32,691
+Ventas, $30.000.000, menos costo de ventas,
+
+87
+00:05:32,711 --> 00:05:36,485
+$18.000.000: margen bruto de $12.000.000.
+
+88
+00:05:36,505 --> 00:05:41,717
+Menos gastos, $5.000.000: utilidad
+antes de impuesto de $7.000.000.
+
+89
+00:05:41,739 --> 00:05:50,080
+Menos el impuesto del 27 %, $1.890.000:
+utilidad neta de $5.110.000.
+
+90
+00:05:50,250 --> 00:05:56,628
+Margen neto: 17 %; de cada $100
+que vende, Rumbo Sur gana $17.
+
+91
+00:05:56,997 --> 00:06:01,656
+Liquidez corriente:
+$12.000.000 ÷ $6.000.000 = 2,0;
+
+92
+00:06:01,676 --> 00:06:05,713
+tiene $2 por cada $1 que debe a corto plazo.
+
+93
+00:06:06,021 --> 00:06:09,549
+Capital de trabajo: $6.000.000 para operar.
+
+94
+00:06:09,871 --> 00:06:14,767
+Eso es interpretar, queridos: decir qué
+significa cada número para la empresa.
+
+95
+00:06:15,767 --> 00:06:18,459
+Quinto tema: Atención de Clientes.
+
+96
+00:06:18,650 --> 00:06:22,323
+El cliente interno es cada área
+que recibe el trabajo de otra.
+
+97
+00:06:22,343 --> 00:06:27,356
+De cada una identificamos su necesidad,
+su reclamo y la solución esperada.
+
+98
+00:06:27,376 --> 00:06:29,775
+Operaciones necesita la tela a tiempo,
+
+99
+00:06:29,795 --> 00:06:33,086
+reclama que las órdenes de
+compra se aprueban tarde,
+
+100
+00:06:33,106 --> 00:06:35,335
+y espera que se aprueben en 2 días.
+
+101
+00:06:35,617 --> 00:06:39,054
+El conflicto tiene 4 niveles: intrapersonal,
+
+102
+00:06:39,074 --> 00:06:42,296
+interpersonal, intragrupal e intergrupal.
+
+103
+00:06:42,349 --> 00:06:46,106
+Entre áreas de una empresa,
+el conflicto es intergrupal.
+
+104
+00:06:46,650 --> 00:06:49,870
+Hay 5 técnicas de resolución,
+según quién decide.
+
+105
+00:06:49,890 --> 00:06:52,979
+En la negociación y la
+mediación deciden las partes;
+
+106
+00:06:52,999 --> 00:06:55,690
+en la mediación, con un tercero que facilita.
+
+107
+00:06:55,710 --> 00:06:58,254
+En la conciliación, el tercero propone;
+
+108
+00:06:58,274 --> 00:07:02,415
+en el arbitraje decide un árbitro;
+y en el juicio, un tribunal.
+
+109
+00:07:02,442 --> 00:07:06,183
+Entre áreas se recomiendan la
+negociación o la mediación.
+
+110
+00:07:06,611 --> 00:07:08,842
+Para eso sirve la reunión de sinergia.
+
+111
+00:07:08,862 --> 00:07:11,861
+Su temario indica asistentes, quién modera,
+
+112
+00:07:11,881 --> 00:07:15,882
+el objetivo y los temas;
+durante ella se escribe un acta.
+
+113
+00:07:15,918 --> 00:07:19,895
+Y termina con un acuerdo: qué,
+quién, cuándo y cómo se comprueba.
+
+114
+00:07:19,915 --> 00:07:25,055
+Por ejemplo: Finanzas aprobará cada
+orden de compra en 2 días hábiles,
+
+115
+00:07:25,075 --> 00:07:29,203
+desde el lunes, y se comprobará
+con un registro semanal.
+
+116
+00:07:30,000 --> 00:07:34,479
+Hoy repasamos 5 temas: Procesos
+Administrativos, Importación,
+
+117
+00:07:34,499 --> 00:07:39,293
+IVA y centralización, Estados
+financieros y Atención de Clientes.
+
+118
+00:07:39,540 --> 00:07:43,118
+Vuelve a mirar los gráficos y
+practica con los datos de Rumbo Sur.
+
+119
+00:07:43,293 --> 00:07:47,678
+Recuerden, queridos: aprender
+bien hoy es trabajar mejor mañana.
+

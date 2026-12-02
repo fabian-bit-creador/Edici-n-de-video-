@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs row" style="left:90px;right:90px;top:110px;gap:26px">
+ <div class="card" id="k1" style="flex:1;height:560px;border-top:12px solid var(--verde)"><h3 class="c-verde">Margen neto</h3>
+   <p style="font-size:25px">Utilidad neta ÷ Ventas</p><div class="num" style="font-size:96px;font-weight:800;color:var(--verde);margin:16px 0">17 %</div>
+   <p id="k1i" style="font-size:27px;font-weight:700">De cada $100 que vende, Rumbo Sur gana $17.</p></div>
+ <div class="card" id="k2" style="flex:1;height:560px;border-top:12px solid var(--azul)"><h3 class="c-azul">Liquidez corriente</h3>
+   <p style="font-size:25px">Activo corriente ÷ Pasivo corriente</p><p class="num" style="font-size:27px;font-weight:700;margin-top:6px">$12.000.000 ÷ $6.000.000</p>
+   <div class="num" style="font-size:96px;font-weight:800;color:var(--azul);margin:6px 0">2,0</div>
+   <p id="k2i" style="font-size:27px;font-weight:700">Tiene $2 por cada $1 que debe a corto plazo.</p></div>
+ <div class="card" id="k3" style="flex:1;height:560px;border-top:12px solid var(--naranjo)"><h3 class="c-naranjo">Capital de trabajo</h3>
+   <p style="font-size:25px">Activo corriente − Pasivo corriente</p><div class="num" style="font-size:78px;font-weight:800;color:var(--naranjo);margin:26px 0">$6.000.000</div>
+   <p id="k3i" style="font-size:27px;font-weight:700">Recursos disponibles para operar.</p></div></div>
+<div class="abs card" id="int" style="left:90px;right:90px;top:710px;background:#24386f;text-align:center;padding:24px">
+  <div style="font-size:33px;font-weight:700;color:#fff"><span style="color:#f2b277">Interpretar</span> = decir qué significa cada número para la empresa</div></div>
+
+<script>const F=[0.15, 6.897, 15.921, 19.771];const D=24.866666666666667;const G0=350.1;const TOTAL=469.50000000000006;const CAP=4;const CAPNAME="Estados financieros";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=0.75;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#k1', B); fadeIn('#k1i', F[0] + 3.0);
+inUp('#k2', F[1]); fadeIn('#k2i', F[1] + 5.4); inUp('#k3', F[2]); fadeIn('#k3i', F[2] + 2.2);
+inUp('#int', F[3] + .3);
+
+globalLayer(); window.READY = true;</script></body></html>

@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:130px">Las 4 etapas de una importación</div>
+<div class="abs" id="ln" style="left:300px;top:395px;width:1320px;height:10px;background:rgba(255,255,255,.8);border-radius:5px;transform-origin:left"></div>
+<div class="abs et" id="et0" style="left:180px;top:300px;width:240px;text-align:center">
+  <div style="margin:0 auto;width:200px;height:200px;border-radius:50%;background:#3d5aa8;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:800;color:#fff;box-shadow:0 14px 40px rgba(0,0,0,.35)">1</div></div>
+<div class="abs card" id="el0" style="left:120px;top:540px;width:360px;text-align:center;padding:24px 18px"><div style="font-size:31px;font-weight:800;color:#3d5aa8">Negociación y compra</div></div><div class="abs et" id="et1" style="left:620px;top:300px;width:240px;text-align:center">
+  <div style="margin:0 auto;width:200px;height:200px;border-radius:50%;background:#e07b24;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:800;color:#fff;box-shadow:0 14px 40px rgba(0,0,0,.35)">2</div></div>
+<div class="abs card" id="el1" style="left:560px;top:540px;width:360px;text-align:center;padding:24px 18px"><div style="font-size:31px;font-weight:800;color:#e07b24">Transporte internacional</div></div><div class="abs et" id="et2" style="left:1060px;top:300px;width:240px;text-align:center">
+  <div style="margin:0 auto;width:200px;height:200px;border-radius:50%;background:#1f9d55;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:800;color:#fff;box-shadow:0 14px 40px rgba(0,0,0,.35)">3</div></div>
+<div class="abs card" id="el2" style="left:1000px;top:540px;width:360px;text-align:center;padding:24px 18px"><div style="font-size:31px;font-weight:800;color:#1f9d55">Despacho en Aduanas</div></div><div class="abs et" id="et3" style="left:1500px;top:300px;width:240px;text-align:center">
+  <div style="margin:0 auto;width:200px;height:200px;border-radius:50%;background:#3d5aa8;display:flex;align-items:center;justify-content:center;font-size:96px;font-weight:800;color:#fff;box-shadow:0 14px 40px rgba(0,0,0,.35)">4</div></div>
+<div class="abs card" id="el3" style="left:1440px;top:540px;width:360px;text-align:center;padding:24px 18px"><div style="font-size:31px;font-weight:800;color:#3d5aa8">Recepción y venta</div></div>
+<script>const F=[0.8, 3.42];const D=14.7;const G0=113.4667;const TOTAL=469.50000000000006;const CAP=2;const CAPNAME="Importación";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=3.12;</script>
+<script src="../base.js"></script>
+<script>
+chapterCard(2, 'Importación', .15, F[1] - .25);
+fadeIn('#scrim', F[1] - .3); inUp('#ti', F[1]); growX('#ln', F[1] + 1.5, 1.2);
+const st = F[1] + 4.2, step = (D - .4 - st - 1.5) / 3;
+[0,1,2,3].forEach(i => { pop('#et' + i, st + i * step); inUp('#el' + i, st + i * step + .25); });
+
+globalLayer(); window.READY = true;</script></body></html>

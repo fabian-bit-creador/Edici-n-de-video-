@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs" style="left:90px;right:90px;top:95px">
+<table class="t" id="tb"><tr id="hd"><th style="width:23%">Documento</th><th style="width:25%">¿Quién lo emite?</th><th style="width:21%">Etapa</th><th style="width:31%">¿Para qué sirve?</th></tr>
+<tr id="d0"><td><b>Factura comercial</b></td><td>Proveedor</td><td>Negociación y compra</td><td>Acredita qué se vendió y a qué precio</td></tr><tr id="d1"><td><b>Bill of Lading (B/L)</b></td><td>Naviera</td><td>Transporte internacional</td><td>Contrato de transporte y comprobante de embarque</td></tr><tr id="d2"><td><b>Póliza de seguro</b></td><td>Aseguradora</td><td>Transporte internacional</td><td>Protege la carga durante el viaje</td></tr><tr id="d3"><td><b>Certificado de origen</b></td><td>Entidad autorizada del país de origen</td><td>Se presenta en el despacho</td><td>Acredita dónde se fabricó la mercancía</td></tr><tr id="d4"><td><b>DIN · Declaración de Ingreso</b></td><td>Agente de aduana, ante el Servicio Nacional de Aduanas</td><td>Despacho en Aduanas</td><td>Declara la mercancía para su ingreso al país</td></tr>
+</table></div>
+
+<script>const F=[0.15, 5.881, 12.457, 17.243, 21.416];const D=28.733333333333334;const G0=128.1667;const TOTAL=469.50000000000006;const CAP=2;const CAPNAME="Importación";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=2.15;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); fadeIn('#tb', B, .3); inUp('#hd', B);
+[0,1,2,3,4].forEach(i => inLeft('#d' + i, Math.max(F[i] + .1, B + .3)));
+
+globalLayer(); window.READY = true;</script></body></html>

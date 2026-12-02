@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs row" id="eq" style="left:110px;right:110px;top:130px;align-items:center;gap:24px">
+  <div class="card" id="e1" style="flex:1;text-align:center;background:var(--azul);color:#fff;font-size:46px;font-weight:800">Activo</div>
+  <div class="title" style="font-size:70px">=</div>
+  <div class="card" id="e2" style="flex:1;text-align:center;background:var(--naranjo);color:#fff;font-size:46px;font-weight:800">Pasivo</div>
+  <div class="title" style="font-size:70px">+</div>
+  <div class="card" id="e3" style="flex:1;text-align:center;background:var(--verde);color:#fff;font-size:46px;font-weight:800">Patrimonio</div></div>
+<div class="abs row" style="left:110px;right:110px;top:300px;gap:24px">
+  <div class="sub" id="s1" style="flex:1;text-align:center;font-size:29px;color:#fff;font-weight:600">Lo que la empresa tiene</div><div style="width:64px"></div>
+  <div class="sub" id="s2" style="flex:1;text-align:center;font-size:29px;color:#fff;font-weight:600">Lo que debe a terceros</div><div style="width:64px"></div>
+  <div class="sub" id="s3" style="flex:1;text-align:center;font-size:29px;color:#fff;font-weight:600">Lo que pertenece a los dueños</div></div>
+<div class="abs" style="left:110px;right:110px;top:400px">
+<table class="t" id="tb"><tr><th style="width:22%"></th><th>Corriente <span style="font-weight:500">(hasta 1 año)</span></th><th>No corriente <span style="font-weight:500">(más de 1 año)</span></th></tr>
+<tr><td><b class="c-azul">Activo</b></td><td>Caja · mochilas en bodega</td><td>Máquinas de coser</td></tr>
+<tr><td><b class="c-naranjo">Pasivo</b></td><td>Deudas con proveedores</td><td>Préstamo de largo plazo</td></tr></table></div>
+
+<script>const F=[0.8, 3.794, 8.536, 13.896];const D=19.533333333333335;const G0=304.9;const TOTAL=469.50000000000006;const CAP=4;const CAPNAME="Estados financieros";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=3.494;</script>
+<script src="../base.js"></script>
+<script>
+chapterCard(4, 'Estados financieros', .15, F[1] - .3);
+fadeIn('#scrim', F[1] - .3); pop('#e1', F[1] + 2.0); fadeIn('#eq .title', F[1] + 2.6); pop('#e2', F[1] + 2.7); pop('#e3', F[1] + 3.3);
+inUp('#s1', F[2] + .2); inUp('#s2', F[2] + 1.9); inUp('#s3', F[2] + 3.7);
+inUp('#tb', F[3] + .3);
+
+globalLayer(); window.READY = true;</script></body></html>

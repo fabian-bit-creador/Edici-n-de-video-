@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:100px">5 técnicas de resolución, según quién decide</div>
+<div class="abs" id="ax" style="left:110px;top:200px;width:1700px;display:flex;justify-content:space-between;font-size:27px;font-weight:700;color:#fff">
+  <span>◀ Deciden las partes</span><span>Decide un tercero ▶</span></div>
+<div class="abs" id="axl" style="left:110px;top:246px;width:1700px;height:6px;background:linear-gradient(90deg,#1f9d55,#e07b24);border-radius:3px;transform-origin:left"></div>
+<div class="abs card tc" id="tc0" style="left:110px;top:560px;width:324px;height:240px;padding:24px 22px;border-top:12px solid #1f9d55">
+  <div style="font-size:33px;font-weight:800">Negociación</div><div style="font-size:25px;font-weight:600;color:#3c4664;margin-top:10px;line-height:1.25">Deciden las partes</div></div><div class="abs card tc" id="tc1" style="left:454px;top:490px;width:324px;height:310px;padding:24px 22px;border-top:12px solid #1f9d55">
+  <div style="font-size:33px;font-weight:800">Mediación</div><div style="font-size:25px;font-weight:600;color:#3c4664;margin-top:10px;line-height:1.25">Deciden las partes; un tercero facilita</div></div><div class="abs card tc" id="tc2" style="left:798px;top:420px;width:324px;height:380px;padding:24px 22px;border-top:12px solid #3d5aa8">
+  <div style="font-size:33px;font-weight:800">Conciliación</div><div style="font-size:25px;font-weight:600;color:#3c4664;margin-top:10px;line-height:1.25">Un tercero propone soluciones</div></div><div class="abs card tc" id="tc3" style="left:1142px;top:350px;width:324px;height:450px;padding:24px 22px;border-top:12px solid #e07b24">
+  <div style="font-size:33px;font-weight:800">Arbitraje</div><div style="font-size:25px;font-weight:600;color:#3c4664;margin-top:10px;line-height:1.25">Decide un árbitro</div></div><div class="abs card tc" id="tc4" style="left:1486px;top:280px;width:324px;height:520px;padding:24px 22px;border-top:12px solid #e07b24">
+  <div style="font-size:33px;font-weight:800">Juicio</div><div style="font-size:25px;font-weight:600;color:#3c4664;margin-top:10px;line-height:1.25">Decide un tribunal</div></div>
+<div class="abs pill bg-verde" id="rec" style="left:110px;top:830px;font-size:28px">✓ Recomendadas entre áreas: negociación o mediación</div>
+
+<script>const F=[0.15, 3.39, 9.21, 15.942];const D=19.833333333333332;const G0=406.5;const TOTAL=469.50000000000006;const CAP=5;const CAPNAME="Atención de Clientes";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=1.35;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#ti', B); fadeIn('#ax', B + .4); growX('#axl', B + .4, 1.2);
+inUp('#tc0', F[1] + .3); inUp('#tc1', F[1] + 2.0); inUp('#tc2', F[2] + .3); inUp('#tc3', F[2] + 2.6); inUp('#tc4', F[2] + 4.9);
+dim('#tc2,#tc3,#tc4', F[3] + .3, .45); hilite('#tc0,#tc1', F[3] + .3, '#1f9d55'); inUp('#rec', F[3] + .6);
+
+globalLayer(); window.READY = true;</script></body></html>

@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs" id="fx" style="left:110px;top:120px;display:flex;gap:22px">
+  <div class="pill bg-azul" id="fx1" style="font-size:34px;padding:14px 30px">IVA = Neto × 19 %</div>
+  <div class="pill bg-verde" id="fx2" style="font-size:34px;padding:14px 30px">Total = Neto + IVA</div></div>
+<div class="abs" style="left:110px;right:110px;top:250px">
+<table class="t" id="tb"><tr><th colspan="4" style="background:#24386f;font-size:30px">Libro de compras · Rumbo Sur</th></tr>
+<tr><th style="background:#3d5aa8">Documento</th><th class="r">Neto</th><th class="r">IVA (19 %)</th><th class="r">Total</th></tr>
+<tr id="rw"><td><b>Factura de compra</b></td><td class="r num" id="n1" style="font-size:32px;font-weight:800"></td><td class="r num c-naranjo" id="n2" style="font-size:32px;font-weight:800"></td><td class="r num c-verde" id="n3" style="font-size:32px;font-weight:800"></td></tr></table></div>
+<div class="abs card" id="no" style="left:110px;right:110px;top:600px;display:flex;align-items:center;gap:40px;border-left:14px solid #c62f2f">
+  <div style="font-size:31px;font-weight:800">No van al libro de compras:</div>
+  <div style="font-size:30px;font-weight:600"><span class="x">✕</span> Boleta de honorarios</div>
+  <div style="font-size:30px;font-weight:600"><span class="x">✕</span> Compras con boleta</div></div>
+
+<script>const F=[0.15, 7.243, 14.479];const D=20.3;const G0=248.4;const TOTAL=469.50000000000006;const CAP=3;const CAPNAME="IVA, libros y centralización";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=1.15;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#fx1', F[0] + 1.2); inUp('#fx2', F[0] + 4.2);
+inUp('#tb', F[1] - .2); counter('#n1', F[1] + .6, .9, 1000000); counter('#n2', F[1] + 2.8, .9, 190000); counter('#n3', F[1] + 4.6, .9, 1190000);
+inUp('#no', F[2] + .2);
+
+globalLayer(); window.READY = true;</script></body></html>

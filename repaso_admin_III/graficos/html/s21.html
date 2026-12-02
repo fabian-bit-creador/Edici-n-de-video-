@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:105px">Reunión de sinergia</div>
+<div class="abs row" style="left:110px;right:110px;top:200px;gap:26px">
+ <div class="card" id="m1" style="width:470px;height:600px;border-top:12px solid var(--azul)"><h3 class="c-azul">1 · Temario</h3>
+  <p class="ti1">• Asistentes</p><p class="ti2">• Quién modera</p><p class="ti3">• Objetivo</p><p class="ti4">• Temas</p></div>
+ <div class="card" id="m2" style="width:400px;height:600px;border-top:12px solid var(--naranjo)"><h3 class="c-naranjo">2 · Acta</h3>
+  <p>Registro escrito de lo que se conversa y se decide.</p>
+  <div style="margin-top:30px"><div style="height:14px;width:90%;background:#dfe4f1;border-radius:7px;margin:16px 0"></div><div style="height:14px;width:75%;background:#dfe4f1;border-radius:7px;margin:16px 0"></div><div style="height:14px;width:85%;background:#dfe4f1;border-radius:7px;margin:16px 0"></div><div style="height:14px;width:60%;background:#dfe4f1;border-radius:7px;margin:16px 0"></div><div style="height:14px;width:80%;background:#dfe4f1;border-radius:7px;margin:16px 0"></div></div></div>
+ <div class="card" id="m3" style="flex:1;height:600px;border-top:12px solid var(--verde)"><h3 class="c-verde">3 · Acuerdo</h3>
+  <div style="display:grid;grid-template-columns:200px 1fr;row-gap:22px;column-gap:18px;margin-top:18px;font-size:27px">
+   <b>Qué</b><span id="q1">Aprobar cada orden de compra en 2 días hábiles</span>
+   <b>Quién</b><span id="q2">Finanzas</span>
+   <b>Cuándo</b><span id="q3">Desde el lunes</span>
+   <b>Cómo se comprueba</b><span id="q4">Registro semanal</span></div></div>
+</div>
+
+<script>const F=[0.278, 2.529, 9.585, 13.582];const D=23.166666666666668;const G0=426.3333;const TOTAL=469.50000000000006;const CAP=5;const CAPNAME="Atención de Clientes";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=2.329;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#ti', B);
+inUp('#m1', F[1]); fadeIn('.ti1', F[1] + 1.2); fadeIn('.ti2', F[1] + 2.0); fadeIn('.ti3', F[1] + 3.0); fadeIn('.ti4', F[1] + 3.9);
+inUp('#m2', F[1] + 4.9); inUp('#m3', F[2]);
+A('#q1,#q2,#q3,#q4', [{opacity:0},{opacity:0}], 0, .1);
+fadeIn('#q2', F[3] + 1.3); fadeIn('#q1', F[3] + 2.4); fadeIn('#q3', F[3] + 5.0); fadeIn('#q4', F[3] + 6.4);
+
+globalLayer(); window.READY = true;</script></body></html>

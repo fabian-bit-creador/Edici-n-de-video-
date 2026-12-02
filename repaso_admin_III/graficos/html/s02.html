@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:115px">4 áreas funcionales de Rumbo Sur</div>
+<div class="abs" style="left:110px;right:110px;top:230px;height:240px">
+  <div class="abs card ar" id="a1" style="left:0;width:385px;height:200px;border-top:12px solid var(--azul)"><h3 class="c-azul" style="font-size:33px">Gestión de<br>Personas</h3></div>
+  <div class="abs card ar" id="a2" style="left:425px;width:385px;height:200px;border-top:12px solid var(--verde)"><h3 class="c-verde" style="font-size:33px">Administración<br>y Finanzas</h3></div>
+  <div class="abs card ar" id="a3" style="left:850px;width:385px;height:200px;border-top:12px solid var(--naranjo)"><h3 class="c-naranjo" style="font-size:33px">Operaciones<br>y Logística</h3></div>
+  <div class="abs card ar" id="a4" style="left:1275px;width:385px;height:200px;border-top:12px solid var(--azul)"><h3 class="c-azul" style="font-size:33px">Marketing</h3></div>
+  <div class="abs wall" style="left:404px;top:-20px;width:8px;height:240px;background:#c62f2f;border-radius:4px;transform-origin:top"></div>
+  <div class="abs wall" style="left:829px;top:-20px;width:8px;height:240px;background:#c62f2f;border-radius:4px;transform-origin:top"></div>
+  <div class="abs wall" style="left:1254px;top:-20px;width:8px;height:240px;background:#c62f2f;border-radius:4px;transform-origin:top"></div>
+</div>
+<div class="abs card" id="silo" style="left:110px;top:520px;width:800px;border-left:14px solid #c62f2f">
+  <h3 style="color:#c62f2f">Trabajo en silos</h3><p>Cada área por su cuenta: se duplican esfuerzos y se pierde información.</p></div>
+<svg class="abs" id="arr" style="left:110px;top:450px" width="1700" height="170">
+  <path d="M192 10 C192 90 850 70 850 150" stroke="#1f9d55" stroke-width="7" fill="none"/>
+  <path d="M617 10 C617 90 850 80 850 150" stroke="#1f9d55" stroke-width="7" fill="none"/>
+  <path d="M1042 10 C1042 90 850 80 850 150" stroke="#1f9d55" stroke-width="7" fill="none"/>
+  <path d="M1467 10 C1467 90 850 70 850 150" stroke="#1f9d55" stroke-width="7" fill="none"/>
+</svg>
+<div class="abs card" id="ali" style="left:560px;top:620px;width:800px;text-align:center;background:#1f9d55">
+  <h3 style="color:#fff">Alineación</h3><p style="color:#eafff2">Todas las áreas empujan hacia los mismos objetivos.</p></div>
+
+<script>const F=[0.15, 9.343, 16.134];const D=21.266666666666666;const G0=36.9333;const TOTAL=469.50000000000006;const CAP=1;const CAPNAME="Procesos Administrativos";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=2.35;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#ti', B);
+const st = F[0] + 2.4, step = (F[1] - st - .4) / 4;
+['#a1','#a2','#a3','#a4'].forEach((s, i) => inUp(s, st + i * step));
+growY('.wall', F[1] + .6, .6); inUp('#silo', F[1] + 1.2);
+fadeOut('.wall', F[2] - .1, .4); fadeOut('#silo', F[2] - .1, .4);
+A('#arr', [{opacity: 0, clipPath: 'inset(0 0 100% 0)'}, {opacity: 1, clipPath: 'inset(0 0 0 0)'}], F[2] + .5, .9);
+inUp('#ali', F[2] + 1.3);
+
+globalLayer(); window.READY = true;</script></body></html>

@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:110px">Resultado del mes</div>
+<div class="abs" style="left:110px;top:230px;width:1700px">
+  <div id="l1" style="font-size:30px;font-weight:700;color:#fff;margin-bottom:8px">IVA débito fiscal (ventas)</div>
+  <div style="display:flex;align-items:center;gap:24px"><div id="b1" style="width:800px;height:80px;background:#e07b24;border-radius:14px;transform-origin:left"></div><div class="num title" id="v1" style="font-size:44px"></div></div>
+  <div id="l2" style="font-size:30px;font-weight:700;color:#fff;margin:26px 0 8px">IVA crédito fiscal (compras)</div>
+  <div style="display:flex;align-items:center;gap:24px"><div id="b2" style="width:600px;height:80px;background:#1f9d55;border-radius:14px;transform-origin:left"></div><div class="num title" id="v2" style="font-size:44px"></div></div>
+</div>
+<div class="abs" id="dif" style="left:1150px;top:316px;width:60px;height:152px;border:5px dashed #fff;border-left:none;border-radius:0 14px 14px 0"></div>
+<div class="abs card" id="ip" style="left:1240px;top:270px;width:570px;text-align:center;border-top:12px solid #e07b24">
+  <div style="font-size:30px;font-weight:700">IVA por pagar</div><div class="num" id="v3" style="font-size:56px;font-weight:800;color:#e07b24"></div>
+  <div class="pill" id="f29" style="background:#24386f;margin-top:10px">Formulario 29</div></div>
+<div class="abs card" id="rem" style="left:110px;top:640px;width:1700px;border-left:14px solid var(--verde);padding:24px 34px">
+  <div style="font-size:30px;font-weight:700">Si el crédito es mayor que el débito → <span class="c-verde">remanente de crédito fiscal</span> que pasa al mes siguiente</div></div>
+
+<script>const F=[0.15, 5.89, 11.29];const D=15.433333333333334;const G0=268.7;const TOTAL=469.50000000000006;const CAP=3;const CAPNAME="IVA, libros y centralización";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=0.75;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#ti', B);
+fadeIn('#l1', F[0] + .8); growX('#b1', F[0] + 1.0, .9); counter('#v1', F[0] + 1.0, .9, 400000);
+fadeIn('#l2', F[0] + 2.8); growX('#b2', F[0] + 3.0, .9); counter('#v2', F[0] + 3.0, .9, 300000);
+fadeIn('#dif', F[1] + .3); inLeft('#ip', F[1] + .7); counter('#v3', F[1] + .8, .9, 100000); pop('#f29', F[1] + 3.4);
+inUp('#rem', F[2] + .2);
+
+globalLayer(); window.READY = true;</script></body></html>

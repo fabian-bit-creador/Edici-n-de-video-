@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:110px">Repasamos 5 temas</div>
+<div class="abs card tp" id="tp0" style="left:110px;top:210px;width:1000px;height:100px;display:flex;align-items:center;gap:26px;padding:0 28px">
+ <div style="width:62px;height:62px;border-radius:50%;background:#3d5aa8;color:#fff;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center">1</div>
+ <div style="font-size:34px;font-weight:800">Procesos Administrativos</div></div><div class="abs card tp" id="tp1" style="left:110px;top:328px;width:1000px;height:100px;display:flex;align-items:center;gap:26px;padding:0 28px">
+ <div style="width:62px;height:62px;border-radius:50%;background:#e07b24;color:#fff;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center">2</div>
+ <div style="font-size:34px;font-weight:800">Importación</div></div><div class="abs card tp" id="tp2" style="left:110px;top:446px;width:1000px;height:100px;display:flex;align-items:center;gap:26px;padding:0 28px">
+ <div style="width:62px;height:62px;border-radius:50%;background:#1f9d55;color:#fff;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center">3</div>
+ <div style="font-size:34px;font-weight:800">IVA, libros y centralización</div></div><div class="abs card tp" id="tp3" style="left:110px;top:564px;width:1000px;height:100px;display:flex;align-items:center;gap:26px;padding:0 28px">
+ <div style="width:62px;height:62px;border-radius:50%;background:#3d5aa8;color:#fff;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center">4</div>
+ <div style="font-size:34px;font-weight:800">Estados financieros</div></div><div class="abs card tp" id="tp4" style="left:110px;top:682px;width:1000px;height:100px;display:flex;align-items:center;gap:26px;padding:0 28px">
+ <div style="width:62px;height:62px;border-radius:50%;background:#e07b24;color:#fff;font-weight:800;font-size:34px;display:flex;align-items:center;justify-content:center">5</div>
+ <div style="font-size:34px;font-weight:800">Atención de Clientes</div></div>
+<div class="abs" id="qt" style="left:160px;right:160px;top:270px;text-align:center">
+  <div style="font-size:40px;font-weight:600;color:#f2b277">Recuerden, queridos:</div>
+  <div style="font-size:76px;font-weight:800;color:#fff;line-height:1.12;margin-top:16px;text-shadow:0 4px 24px rgba(0,0,0,.45)">aprender bien hoy es<br>trabajar mejor mañana.</div></div>
+<div class="abs" id="lg" style="left:710px;top:640px;display:flex;align-items:center;gap:26px;background:#fff;border-radius:22px;padding:14px 30px;box-shadow:0 12px 40px rgba(0,0,0,.35)">
+  <img src="../../logos/belen.png" style="height:92px"><div style="width:2px;height:70px;background:#d6dcec"></div><img src="../../logos/tp.png" style="height:92px"></div>
+
+<script>const F=[0.5, 10.04, 13.793];const D=20.0;const G0=449.5;const TOTAL=469.50000000000006;const CAP=6;const CAPNAME="";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=2.0;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#ti', B);
+const st = F[0] + 1.9, step = (F[1] - .6 - st) / 4.4;
+[0,1,2,3,4].forEach(i => inLeft('#tp' + i, st + i * step));
+fadeOut('#ti,.tp', F[2] - .3, .4);
+inUp('#qt', F[2]); inUp('#lg', F[2] + 2.0);
+
+globalLayer(); window.READY = true;</script></body></html>

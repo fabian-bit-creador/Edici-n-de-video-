@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"></head>
+<body>
+<div class="scrim" id="scrim"></div>
+<div class="abs title" id="ti" style="left:110px;top:115px">¿Cómo se escribe una actividad?</div>
+<div class="abs row" style="left:110px;right:110px;top:250px;align-items:center;gap:22px">
+  <div class="card" id="f1" style="flex:1;text-align:center;background:var(--azul);color:#fff;font-size:36px;font-weight:800">Verbo de acción</div>
+  <div class="title" id="p1" style="font-size:60px">+</div>
+  <div class="card" id="f2" style="flex:1;text-align:center;background:var(--naranjo);color:#fff;font-size:36px;font-weight:800">Lo que se hará</div>
+  <div class="title" id="p2" style="font-size:60px">+</div>
+  <div class="card" id="f3" style="flex:1.25;text-align:center;background:var(--verde);color:#fff;font-size:36px;font-weight:800">Resultado esperado comprobable</div>
+</div>
+<div class="abs card" id="ex" style="left:110px;right:110px;top:480px;padding:38px 46px">
+  <div style="font-size:26px;font-weight:700;color:var(--gris);letter-spacing:2px;text-transform:uppercase;margin-bottom:14px">Ejemplo</div>
+  <div style="font-size:40px;line-height:1.35;font-weight:700">
+   <span id="e1" style="background:var(--azul);color:#fff;border-radius:10px;padding:2px 12px">Capacitar</span>
+   <span id="e2" style="color:var(--naranjo)">al equipo de costura en telas recicladas,</span>
+   <span id="e3" style="color:var(--verde)">logrando que cada persona confeccione una mochila sin fallas.</span></div>
+</div>
+
+<script>const F=[0.15, 2.193, 6.966];const D=15.333333333333334;const G0=58.2;const TOTAL=469.50000000000006;const CAP=1;const CAPNAME="Procesos Administrativos";const CHTICKS=[15.0, 113.4667, 229.2, 304.9, 374.9667, 449.5];const B=1.993;</script>
+<script src="../base.js"></script>
+<script>
+fadeIn('#scrim', B); inUp('#ti', B);
+inUp('#f1', F[1]); fadeIn('#p1', F[1] + 1.0); inUp('#f2', F[1] + 1.1); fadeIn('#p2', F[1] + 2.2); inUp('#f3', F[1] + 2.4);
+inUp('#ex', F[2]); fadeIn('#e1', F[2] + 1.0); fadeIn('#e2', F[2] + 1.8); fadeIn('#e3', F[2] + 4.2);
+
+globalLayer(); window.READY = true;</script></body></html>
