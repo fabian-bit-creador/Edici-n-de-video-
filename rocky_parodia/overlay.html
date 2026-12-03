@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:'Inter','DejaVu Sans',sans-serif}
+.card{position:absolute;background:#fff;padding:16px 16px 16px;border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.65);opacity:0}
+.card .ph{overflow:hidden;border-radius:12px;position:relative}
+.card img{display:block;width:100%;height:100%;object-fit:cover}
+.flash{position:absolute;inset:0;background:#fff;opacity:0}
+#fin{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#24386f 0%,#0b1124 70%);opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#fin .t1{font-size:104px;font-weight:900;color:#fff;letter-spacing:-1px;line-height:1.02;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#fin .t2{margin-top:26px;font-size:52px;font-weight:800;color:#f2b277;text-transform:uppercase;letter-spacing:2px}
+#fin .t3{margin-top:18px;font-size:40px;font-weight:600;color:#dfe6fa}
+#fin .logos{margin-top:70px;display:flex;align-items:center;gap:30px;background:#fff;border-radius:26px;padding:18px 36px}
+#fin .logos img{height:120px}
+#fin .cred{position:absolute;bottom:70px;font-size:26px;color:rgba(255,255,255,.6)}
+</style></head><body>
+<div class="flash" id="flash"></div>
+<div id="cards"></div>
+<div id="fin">
+  <div class="t1" id="f1">¡VAMOS,<br>III MEDIO!</div>
+  <div class="t2" id="f2">Examen de especialidad</div>
+  <div class="t3" id="f3">A darlo todo. Nos vemos en la cima.</div>
+  <div class="logos" id="f4"><img src="fotos/belen.png"><div style="width:3px;height:90px;background:#d6dcec"></div><img src="fotos/tp.png"></div>
+  <div class="cred">Audio: @one.percent454 (TikTok) · Parodia con fines educativos</div>
+</div>
+<script>
+// [foto, t0, t1, x, y, w, h, rot]
+const C = [
+ ['foto06', 11.05, 13.45, 300, 150, 480, 640, -4],
+ ['foto07', 13.55, 15.95, 300, 150, 480, 640, 4],
+ ['foto08', 16.10, 19.35, 330, 110, 420, 746, -3],
+ ['foto09', 19.50, 22.20, 330, 110, 420, 746, 3],
+ ['foto11', 22.30, 25.00, 300, 150, 480, 640, -4],
+ ['foto12', 25.10, 27.70, 90, 230, 900, 405, 3],
+ ['foto13', 27.80, 30.30, 330, 110, 420, 746, -3],
+ ['foto10', 37.60, 43.20, 60, 200, 960, 540, -2],
+];
+const cards = document.getElementById('cards'); const A = [];
+C.forEach(([f, t0, t1, x, y, w, h, r], i) => {
+  const d = document.createElement('div'); d.className = 'card';
+  d.style.cssText = `left:${x}px;top:${y}px;width:${w + 32}px;height:${h + 32}px`;
+  d.innerHTML = `<div class="ph" style="width:${w}px;height:${h}px"><img src="fotos/norm/${f}.jpg"></div>`;
+  cards.appendChild(d); A.push({d, img: d.querySelector('img'), t0, t1, r});
+});
+const ease = k => 1 - Math.pow(1 - k, 3);
+function seek(t){
+  let fl = 0;
+  A.forEach(c => {
+    const s = c.d.style;
+    if (t < c.t0 || t > c.t1){ s.opacity = 0; return; }
+    const a = (t - c.t0), b = (c.t1 - t), D = c.t1 - c.t0;
+    const kin = Math.min(1, a / .35), kout = Math.min(1, b / .3);
+    const sc = (kin < 1 ? .55 + .5 * ease(kin) - .05 * Math.max(0, (kin - .7) / .3) : 1) * (kout < 1 ? .9 + .1 * kout : 1);
+    s.opacity = Math.min(kin * 1.6, kout, 1);
+    s.transform = `rotate(${c.r * (0.4 + 0.6 * ease(kin))}deg) scale(${sc}) translateY(${(1 - kout) * -40}px)`;
+    c.img.style.transform = `scale(${1.04 + .08 * (a / D)})`;
+    if (a < .18) fl = Math.max(fl, .55 * (1 - a / .18));
+  });
+  document.getElementById('flash').style.opacity = fl;
+  // cierre
+  const T0 = 43.3, fin = document.getElementById('fin');
+  fin.style.opacity = t < T0 ? 0 : Math.min(1, (t - T0) / .25);
+  const pop = (id, st) => { const k = Math.max(0, Math.min(1, (t - T0 - st) / .45)); const e = document.getElementById(id).style; e.opacity = k; e.transform = `translateY(${(1 - ease(k)) * 40}px) scale(${.9 + .1 * ease(k)})`; };
+  pop('f1', .1); pop('f2', .7); pop('f3', 1.2); pop('f4', 1.7);
+}
+window.READY = true;
+</script></body></html>
