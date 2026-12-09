@@ -1,0 +1,5 @@
+previa/
+*.parts/
+video_mudo.mp4
+musica.wav
+node_modules/

@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reforma de Estatutos 2026 · Video informativo</title>
+<style>
+@font-face{font-family:"LF";src:url(assets/fonts/libre-franklin-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"LF";src:url(assets/fonts/libre-franklin-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"LF";src:url(assets/fonts/libre-franklin-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"LF";src:url(assets/fonts/libre-franklin-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:"LF";src:url(assets/fonts/libre-franklin-latin-800-normal.woff2) format("woff2");font-weight:800}
+@font-face{font-family:"LF";src:url(assets/fonts/libre-franklin-latin-900-normal.woff2) format("woff2");font-weight:900}
+:root{
+  --bg:#FCFBF7; --ink:#232323; --muted:#595958; --soft:#F3F2EE; --line:#E6E5E2;
+  --teal:#4495A2; --teal-d:#2F6F7A; --teal-l:#E7F1F3; --green:#7FA756; --yellow:#F9D448; --orange:#E06742;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg)}
+body{font-family:"LF",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--bg)}
+#bg{position:absolute;inset:0;pointer-events:none}
+.dia{position:absolute;transform-origin:center}
+.scene{position:absolute;inset:0;padding:80px 130px 130px;display:none;flex-direction:column;justify-content:center}
+.seq{will-change:opacity,transform}
+
+/* header */
+.kicker{font-size:24px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.kicker .art{color:var(--muted);font-weight:600;letter-spacing:.08em}
+h2{font-size:64px;font-weight:800;line-height:1.08;letter-spacing:-.01em;margin-top:14px;max-width:1500px}
+.lead{font-size:34px;line-height:1.4;color:var(--muted);margin-top:22px;max-width:1500px}
+.lead b{color:var(--ink)}
+
+/* footer */
+#foot{position:absolute;left:130px;right:130px;bottom:52px;height:40px;display:flex;align-items:center;gap:28px;font-size:20px;color:var(--muted);transition:none}
+#foot .lbl{font-weight:700;color:var(--ink);white-space:nowrap;min-width:420px}
+#foot .lbl span{color:var(--teal)}
+#foot .bars{flex:1;display:flex;gap:8px}
+#foot .bar{flex:1;height:6px;border-radius:3px;background:var(--line);overflow:hidden;position:relative}
+#foot .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--teal);width:0}
+#foot .brand{white-space:nowrap;font-weight:600;letter-spacing:.04em}
+
+/* statement */
+.center{display:flex;flex-direction:column;justify-content:center;flex:1;padding-bottom:20px}
+.big{font-size:76px;font-weight:800;line-height:1.12;letter-spacing:-.015em;max-width:1560px}
+.big em{font-style:normal;color:var(--teal)}
+.mid{font-size:46px;font-weight:600;line-height:1.3;color:var(--muted);max-width:1500px;margin-top:34px}
+.mid b{color:var(--ink);font-weight:800}
+
+/* cover */
+.cover{display:grid;grid-template-columns:640px 1fr;position:absolute;inset:0}
+.cover .left{background:#F4F1E6;position:relative;overflow:hidden}
+.cover .right{padding:0 140px 0 120px;display:flex;flex-direction:column;justify-content:center}
+.cover img{width:400px}
+.cover h1{font-size:104px;font-weight:800;line-height:1.0;letter-spacing:-.02em;margin-top:56px}
+.cover .sub{font-size:40px;font-weight:500;color:var(--muted);margin-top:26px}
+.cover .org{font-size:26px;color:var(--muted);margin-top:60px;padding-top:28px;border-top:2px solid var(--line);font-weight:500}
+.cover .tag{display:inline-block;margin-top:44px;background:var(--teal);color:#fff;font-weight:700;font-size:24px;letter-spacing:.12em;text-transform:uppercase;padding:14px 22px;border-radius:8px;align-self:flex-start}
+
+/* chapter */
+.chap{display:flex;align-items:center;flex:1;gap:90px}
+.chap .num{font-size:300px;font-weight:900;line-height:.8;color:transparent;-webkit-text-stroke:4px var(--teal);letter-spacing:-.04em}
+.chap .ttl{font-size:96px;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+.chap .what{font-size:34px;color:var(--muted);margin-top:30px;line-height:1.45;max-width:1000px}
+.chap .k{font-size:26px;font-weight:700;letter-spacing:.18em;color:var(--teal);text-transform:uppercase;margin-bottom:22px}
+
+/* compare */
+.cmp{margin-top:44px;display:grid;grid-template-columns:330px 1fr 1fr;column-gap:22px;row-gap:18px}
+.cmp .hd{font-size:21px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:0 26px 2px}
+.cmp .hd.h{color:var(--muted)} .cmp .hd.p{color:var(--teal)}
+.row{display:contents}
+.cell{border-radius:14px;padding:24px 28px;font-size:32px;line-height:1.35}
+.cell.t{background:#fff;border:2px solid var(--line);font-weight:800;display:flex;align-items:center;font-size:31px}
+.cell.h{background:var(--soft);color:var(--muted)}
+.cell.p{background:var(--teal-l);border-left:7px solid var(--teal);color:var(--ink);font-weight:500}
+.cell small{display:block;font-size:21px;color:var(--muted);font-weight:600;margin-top:6px;letter-spacing:.02em}
+
+/* cards */
+.cards{display:grid;gap:26px;margin-top:46px}
+.card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:32px 34px;position:relative}
+.card .ic{width:62px;height:62px;border-radius:14px;background:var(--teal-l);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.card .ic svg{width:36px;height:36px;stroke:var(--teal-d);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:37px;font-weight:800;line-height:1.15}
+.card p{font-size:30px;line-height:1.4;color:var(--muted);margin-top:12px}
+.card p b{color:var(--ink)}
+.card .tg{position:absolute;top:28px;right:28px;font-size:18px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);background:var(--teal-l);padding:7px 12px;border-radius:6px}
+.card .before{margin-top:16px;padding-top:14px;border-top:2px dashed var(--line);font-size:25px;color:var(--muted);line-height:1.35}
+.card .before b{letter-spacing:.12em;font-size:18px;color:#8a8a88;margin-right:8px}
+.card.row1{display:flex;gap:26px;align-items:flex-start;padding:26px 30px}
+.card.row1 .ic{margin:0;flex:none}
+.card.row1 h3{font-size:34px}
+.card.row1 p{font-size:28px;margin-top:6px}
+
+/* note */
+.note{margin-top:34px;background:#FFF7D6;border-left:7px solid var(--yellow);border-radius:12px;padding:22px 30px;font-size:29px;line-height:1.4;color:#3b3a33;max-width:1660px}
+.note b{color:var(--ink)}
+.note.teal{background:var(--teal-l);border-color:var(--teal)}
+
+/* steps */
+.steps{display:grid;gap:22px;margin-top:52px}
+.step{background:#fff;border:2px solid var(--line);border-radius:18px;padding:30px 28px;position:relative}
+.step .n{font-size:20px;font-weight:800;letter-spacing:.16em;color:var(--teal)}
+.step h3{font-size:34px;font-weight:800;margin-top:10px;line-height:1.15}
+.step p{font-size:27px;line-height:1.4;color:var(--muted);margin-top:12px}
+.step .days{display:inline-block;margin-top:14px;background:var(--teal);color:#fff;font-weight:800;font-size:22px;padding:6px 14px;border-radius:8px}
+.step .badge{position:absolute;top:-18px;left:24px;background:var(--yellow);font-size:17px;font-weight:800;letter-spacing:.12em;padding:6px 12px;border-radius:7px}
+.step.done{background:var(--teal-l);border-color:#bcdbe0}
+
+/* bignum */
+.bn{display:flex;align-items:center;gap:60px;margin-top:60px}
+.bn .old{font-size:120px;font-weight:800;color:#a9a8a4;position:relative}
+.bn .old:after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:8px;background:#a9a8a4;border-radius:4px;transform:scaleX(var(--s,0));transform-origin:left}
+.bn .arr svg{width:110px;height:60px;stroke:var(--teal);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.bn .new{font-size:170px;font-weight:900;color:var(--teal);letter-spacing:-.02em}
+.bn .cap{font-size:26px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+
+/* dots */
+.dots{display:grid;grid-template-columns:repeat(25,1fr);gap:10px;width:820px}
+.dots i{display:block;width:22px;height:22px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--teal)}
+.qz{display:grid;grid-template-columns:1fr 820px;gap:90px;align-items:center;margin-top:50px}
+.qz .t1{font-size:44px;font-weight:800;line-height:1.2}
+.qz .t2{font-size:30px;color:var(--muted);line-height:1.45;margin-top:26px}
+.qz .ex{font-size:28px;color:var(--muted);margin-top:26px;text-align:left}
+.qz .ex b{color:var(--teal-d);font-size:34px}
+
+/* table */
+.tbl{margin-top:40px;width:100%;border-collapse:separate;border-spacing:0 14px}
+.tr{display:grid;grid-template-columns:90px 1fr 300px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:16px;padding:20px 28px;margin-bottom:14px}
+.tr .i{font-size:40px;font-weight:900;color:var(--teal)}
+.tr .d{font-size:33px;font-weight:700}
+.tr .d small{display:block;font-size:22px;color:var(--muted);font-weight:500;margin-top:4px}
+.tr .s{justify-self:end;font-size:34px;font-weight:900;background:var(--teal-l);color:var(--teal-d);padding:10px 22px;border-radius:10px}
+.tr .s.x{background:var(--ink);color:#fff}
+
+/* three columns faltas */
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
+.col{background:#fff;border:2px solid var(--line);border-radius:18px;padding:28px 30px;display:flex;flex-direction:column}
+.col .lv{display:inline-block;font-size:20px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:7px 14px;border-radius:7px;align-self:flex-start}
+.col ul{list-style:none;margin-top:18px;flex:1}
+.col li{font-size:26px;line-height:1.35;padding:9px 0 9px 26px;position:relative;color:#3a3a39;border-bottom:1px solid #efeee9}
+.col li:last-child{border-bottom:none}
+.col li:before{content:"";position:absolute;left:4px;top:20px;width:9px;height:9px;border-radius:2px;transform:rotate(45deg);background:currentColor;opacity:.45}
+.col .sx{margin-top:14px;background:var(--soft);border-radius:10px;padding:14px 18px;font-size:25px;line-height:1.35}
+.col .sx b{display:block;font-size:16px;letter-spacing:.16em;color:var(--muted);margin-bottom:4px}
+
+/* summary list */
+.sum{margin-top:40px;display:flex;flex-direction:column;gap:18px}
+.sum .it{display:flex;gap:28px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:16px;padding:22px 30px}
+.sum .it .d{width:22px;height:22px;transform:rotate(45deg);border-radius:4px;flex:none}
+.sum .it p{font-size:34px;line-height:1.35;font-weight:500}
+.sum .it p b{font-weight:800}
+
+.chips{display:flex;flex-wrap:wrap;gap:16px;margin-top:40px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:999px;padding:16px 26px;font-size:28px;font-weight:700;display:flex;gap:14px;align-items:center}
+.chip i{font-style:normal;color:var(--teal);font-weight:900}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:46px}
+.stat{background:#fff;border:2px solid var(--line);border-radius:18px;padding:30px}
+.stat .v{font-size:84px;font-weight:900;color:var(--teal);line-height:1}
+.stat .l{font-size:22px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.stat p{font-size:29px;line-height:1.4;color:var(--muted);margin-top:14px}
+
+.src{position:absolute;left:130px;right:130px;bottom:56px;font-size:20px;color:#8a8a88;line-height:1.4}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg"></div>
+  <div id="scenes"></div>
+  <div id="foot"><div class="lbl"></div><div class="bars"></div><div class="brand">Reforma de Estatutos 2026</div></div>
+</div>
+<script>
+/* ---------- iconos (trazos simples) ---------- */
+const I = {
+  money:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/>',
+  mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>',
+  users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+  shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+  eye:'<path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19M1 1l22 22"/><path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/>',
+  laptop:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/>',
+  chat:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+  doc:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/>',
+  scale:'<path d="M12 3v18M5 21h14M3 7h18"/><path d="m6 7-3 7a3 3 0 0 0 6 0zM18 7l-3 7a3 3 0 0 0 6 0z"/>',
+  chart:'<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>',
+  calendar:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+  swap:'<path d="M17 3l4 4-4 4"/><path d="M3 7h18"/><path d="M7 21l-4-4 4-4"/><path d="M21 17H3"/>',
+  handshake:'<path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/>',
+  megaphone:'<path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+  building:'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/>',
+  pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+  lock:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+  check:'<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/>',
+  clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+  vote:'<path d="m9 12 2 2 4-4"/><path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7z"/><path d="M22 19H2"/>',
+  search:'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>',
+  book:'<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+  list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+  move:'<path d="M5 12h14M12 5l7 7-7 7"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/>',
+  db:'<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>',
+};
+const ico = k => `<div class="ic"><svg viewBox="0 0 24 24">${I[k]}</svg></div>`;
+
+/* ---------- capítulos ---------- */
+const CH = ['Cómo se vota','Cuotas y deudas','Asambleas y participación','Directorio: decisiones y control','Afiliación y calidad de socio','Faltas y sanciones','Otros cambios'];
+
+/* ---------- plantillas ---------- */
+const head = (ch, art, title, lead, kicker) =>
+  `<div class="seq"><div class="kicker">${ch==null ? (kicker||'') : `${String(ch+1).padStart(2,'0')} · ${CH[ch]}${art?` <span class="art">· ${art}</span>`:''}`}</div><h2>${title}</h2></div>` +
+  (lead?`<p class="lead seq">${lead}</p>`:'');
+
+const T = {
+  cover: () => ({ch:null, hold:2.5, html:`
+    <div class="cover">
+      <div class="left"><div id="coverDias"></div></div>
+      <div class="right">
+        <div class="seq"><img src="assets/logo-sindicato.png"></div>
+        <h1 class="seq">Reforma de<br>Estatutos 2026</h1>
+        <div class="sub seq">Qué cambia y cómo se vota</div>
+        <div class="tag seq">Video informativo</div>
+        <div class="org seq">Sindicato de Empresa N°1 Fundación Belén Educa</div>
+      </div>
+    </div>`}),
+
+  statement: (o) => ({ch:o.ch??null, hold:o.hold??2.2, html:`
+    <div class="center">
+      ${o.kicker?`<div class="kicker seq" style="margin-bottom:30px">${o.kicker}</div>`:''}
+      ${o.big.map(b=>`<div class="big seq">${b}</div>`).join('')}
+      ${(o.mid||[]).map(m=>`<div class="mid seq">${m}</div>`).join('')}
+    </div>`}),
+
+  chapter: (n, what) => ({ch:n, chap:true, hold:1.6, html:`
+    <div class="chap">
+      <div class="num seq">${String(n+1).padStart(2,'0')}</div>
+      <div>
+        <div class="k seq">Capítulo ${n+1} de ${CH.length}</div>
+        <div class="ttl seq">${CH[n]}</div>
+        ${what?`<div class="what seq">${what}</div>`:''}
+      </div>
+    </div>`}),
+
+  compare: (o) => ({ch:o.ch, html: head(o.ch,o.art,o.title,o.lead) + `
+    <div class="cmp seq">
+      <div></div><div class="hd h">Hoy · estatuto vigente</div><div class="hd p">Propuesta</div>
+    </div>
+    <div class="cmp" style="margin-top:14px">
+      ${o.rows.map(r=>`<div class="row seq"><div class="cell t">${r[0]}</div><div class="cell h">${r[1]}</div><div class="cell p">${r[2]}</div></div>`).join('')}
+    </div>
+    ${o.note?`<div class="note seq ${o.noteCls||''}">${o.note}</div>`:''}`}),
+
+  cards: (o) => ({ch:o.ch, hold:o.hold, html: head(o.ch,o.art,o.title,o.lead,o.kicker) + `
+    <div class="cards" style="grid-template-columns:repeat(${o.cols||3},1fr);${o.cardsStyle||''}">
+      ${o.cards.map(c=>`<div class="card seq ${o.row1?'row1':''}">${c.tag?`<div class="tg">${c.tag}</div>`:''}${ico(c.ic)}<div><h3>${c.h}</h3>${c.p?`<p>${c.p}</p>`:''}${c.before?`<div class="before"><b>HOY</b>${c.before}</div>`:''}</div></div>`).join('')}
+    </div>
+    ${o.note?`<div class="note seq ${o.noteCls||''}">${o.note}</div>`:''}`}),
+
+  steps: (o) => ({ch:o.ch, html: head(o.ch,o.art,o.title,o.lead) + `
+    <div class="steps" style="grid-template-columns:repeat(${o.steps.length},1fr)">
+      ${o.steps.map((s,i)=>`<div class="step seq ${s.done?'done':''}">${s.badge?`<div class="badge">${s.badge}</div>`:''}<div class="n">PASO ${i+1}</div><h3>${s.h}</h3>${s.days?`<div class="days">${s.days}</div>`:''}<p>${s.p}</p></div>`).join('')}
+    </div>
+    ${o.note?`<div class="note seq ${o.noteCls||''}">${o.note}</div>`:''}`}),
+
+  custom: (o) => ({ch:o.ch, hold:o.hold, html: (o.title?head(o.ch,o.art,o.title,o.lead):'') + o.body}),
+};
+
+/* ---------- guion ---------- */
+const S = [
+  T.cover(),
+
+  T.statement({kicker:'Antes de empezar', big:['Este video <em>no</em> busca que votes a favor ni en contra.'],
+    mid:['Su objetivo es que conozcas <b>qué cambia</b>, para que decidas <b>con información</b>.']}),
+
+  T.statement({kicker:'¿Qué es el estatuto?', big:['Es la norma interna que rige al sindicato.'],
+    mid:['Define cómo se decide, cómo se elige el directorio, cuánto se paga de cuota y qué <b>derechos y deberes</b> tiene cada socio.',
+         'Hoy rige el estatuto de <b>2023</b>. Se propone reformarlo con un nuevo texto de <b>noviembre de 2026</b>.']}),
+
+  T.custom({ch:null, hold:2, body:`
+    <div class="kicker seq">La propuesta en una mirada</div>
+    <h2 class="seq" style="margin-top:14px">Mantiene la estructura del estatuto, pero cambia el fondo de varios artículos y agrega reglas nuevas.</h2>
+    <p class="lead seq">Revisaremos los cambios en siete temas:</p>
+    <div class="chips">${CH.map((c,i)=>`<div class="chip seq"><i>${String(i+1).padStart(2,'0')}</i>${c}</div>`).join('')}</div>`}),
+
+  /* 1 · cómo se vota */
+  T.chapter(0),
+  T.steps({ch:0, art:'Art. 9°', title:'Procedimiento de reforma',
+    steps:[
+      {h:'Convocatoria', p:'Se dan a conocer las reformas; los socios pueden proponer otras.', done:true, badge:'REALIZADA · 7 NOV'},
+      {h:'Discusión', p:'La asamblea discute la propuesta antes del día de la votación.'},
+      {h:'Votación secreta', p:'Ante ministro de fe o por sistema electrónico autorizado por la DT.'},
+      {h:'Acta y estatuto', p:'Se redacta el acta con el texto aprobado.'},
+      {h:'Depósito en la DT', p:'Para que la reforma tenga validez legal.'},
+    ]}),
+  T.custom({ch:0, art:'Art. 9°', title:'¿Qué mayoría se necesita?', body:`
+    <div class="qz">
+      <div>
+        <div class="t1 seq">La reforma se aprueba con la <span style="color:var(--teal)">mayoría absoluta de los socios al día</span> en sus cuotas.</div>
+        <div class="t2 seq">Más de la mitad de <b style="color:var(--ink)">todos</b> los socios al día. No basta la mayoría de quienes asisten o votan.</div>
+      </div>
+      <div class="seq">
+        <div class="dots" data-type="dots" data-total="200" data-on="101"></div>
+        <div class="ex">Ejemplo: con 200 socios al día, se necesitan al menos <b>101 votos a favor</b>.</div>
+      </div>
+    </div>`}),
+
+  /* 2 · cuotas y deudas */
+  T.chapter(1),
+  T.custom({ch:1, art:'Art. 37°', title:'La cuota sube y se reajusta cada año', hold:2.5, body:`
+    <div class="bn seq">
+      <div><div class="cap">Hoy</div><div class="old" data-type="strike">$3.000</div></div>
+      <div class="arr"><svg viewBox="0 0 110 60"><path d="M5 30h95M75 8l25 22-25 22"/></svg></div>
+      <div><div class="cap" style="color:var(--teal)">Propuesta · cuota mensual</div><div class="new" data-type="count" data-from="3000" data-to="5000">$5.000</div></div>
+    </div>
+    <div class="cards" style="grid-template-columns:repeat(3,1fr);margin-top:56px">
+      <div class="card seq row1">${ico('money')}<div><h3>Incorporación</h3><p>También sube de $3.000 a <b>$5.000</b>.</p></div></div>
+      <div class="card seq row1">${ico('chart')}<div><h3>Reajuste</h3><p>Cada <b>enero</b>, según el <b>IPC</b> del año anterior.</p></div></div>
+      <div class="card seq row1">${ico('calendar')}<div><h3>En la práctica</h3><p><b>$2.000 más al mes</b> ($24.000 al año), antes del IPC.</p></div></div>
+    </div>`}),
+  T.compare({ch:1, art:'Arts. 30° y 42°', title:'Deudas de cuotas',
+    rows:[
+      ['Se deja de ser socio', 'Al no pagar por <b>más de 6 meses</b>.', 'Al no pagar <b>3 meses seguidos</b>, constatado en acta y comunicado al socio.'],
+      ['Aviso del tesorero', 'Al deber <b>5 cuotas</b>, por carta certificada.', 'Al deber <b>2 cuotas</b>, por correo electrónico.'],
+      ['Beneficios sociales', 'Se suspenden con 2 cuotas atrasadas, hasta pagar.', 'Igual, pero también se recuperan si el atraso se <b>justifica</b>.'],
+    ]}),
+  T.cards({ch:1, art:'Arts. 30°, 37° y 42°', title:'Excepciones y licencias médicas', cols:2,
+    cards:[
+      {ic:'shield', h:'No cuenta como deuda', p:'Si el <b>empleador no descontó</b> la cuota, durante una <b>licencia médica</b> o en el plazo de gracia.'},
+      {ic:'clock', h:'Con licencia médica', p:'La cuota se paga directo, con hasta <b>60 días</b> desde la reincorporación sin quedar en mora.'},
+    ],
+    note:'<b>Nuevo deber:</b> avisar al tesorero si no se descuenta la cuota, y pagarla directamente.'}),
+
+  /* 3 · asambleas */
+  T.chapter(2),
+  T.compare({ch:2, art:'Art. 7°', title:'Asambleas',
+    rows:[
+      ['Citación', 'Por carteles, con 3 días de anticipación.', '<b>3 días hábiles</b>, por carteles o medios electrónicos.'],
+      ['Modalidad', 'Online desde 2022, sin reglas de identidad ni quórum.', 'Presencial, <b>a distancia o híbrida</b>, con identificación y quórum de presentes y conectados.'],
+      ['Horario', 'El que señale el directorio.', 'Horario preferente anual, <b>fuera de la jornada</b> salvo acuerdo con el empleador. Duración referencial: 1,5 h.'],
+    ]}),
+  T.cards({ch:2, art:'Art. 35°', title:'Tres nuevos derechos de los socios', lead:'Los derechos actuales se mantienen. Se agregan:',
+    cards:[
+      {ic:'eye', tag:'Letra f', h:'Reserva de identidad', p:'Para quien denuncie una vulneración, sin afectar la defensa del afectado.'},
+      {ic:'chat', tag:'Letra g', h:'Canales digitales', p:'Plantear consultas y propuestas por plataformas oficiales del sindicato.'},
+      {ic:'laptop', tag:'Letra h', h:'Participar a distancia', p:'En asambleas a distancia o híbridas.'},
+    ]}),
+  T.cards({ch:2, art:'Arts. 26° y 37°', title:'El correo electrónico pasa a ser la vía oficial', cols:3,
+    cards:[
+      {ic:'mail', h:'Canal oficial', p:'A quien no tenga correo, se le comunica por escrito.', before:'No había una vía oficial definida.'},
+      {ic:'clock', h:'Vale desde el envío', p:'Lo enviado al correo registrado se entiende comunicado.'},
+      {ic:'user', h:'Nuevo deber', p:'Mantener el correo al día. No acusar recibo <b>no es falta</b>.'},
+    ]}),
+  T.custom({ch:2, art:'Art. 32°', title:'Nueva Comisión de Colaboración y Participación', lead:'Organiza la colaboración de los socios en las actividades del sindicato.', body:`
+    <div class="stats">
+      <div class="stat seq"><div class="l">Integrantes</div><div class="v">3+</div><p>Socios designados por la asamblea.</p></div>
+      <div class="stat seq"><div class="l">Composición</div><div class="v">Mixta</div><p>Con representación de los colegios.</p></div>
+      <div class="stat seq"><div class="l">Duración</div><div class="v">1 año</div><p>Por integrante.</p></div>
+      <div class="stat seq"><div class="l">Rotación</div><div class="v">Máx. 2</div><p>Períodos seguidos.</p></div>
+    </div>`}),
+  T.statement({ch:2, kicker:'03 · Asambleas y participación <span style="color:var(--muted)">· Art. 41°</span>',
+    big:['Votación electrónica'],
+    mid:['Las votaciones secretas o ante ministro de fe podrán hacerse con un <b>sistema electrónico autorizado por la Dirección del Trabajo</b>, si lo acuerda el directorio o la asamblea.',
+         'Por ejemplo: elección de directorio, censura o reforma de estatutos.']}),
+
+  /* 4 · directorio */
+  T.chapter(3),
+  T.custom({ch:3, art:'Art. 24°', title:'Límites al presidente', lead:'No podrá decidir solo. Requerirán <b>acuerdo de asamblea o consulta vinculante</b>:', body:`
+    <div class="cards" style="grid-template-columns:repeat(2,1fr);gap:20px;margin-top:36px">
+      <div class="card row1 seq">${ico('handshake')}<div><h3>Acuerdos con el empleador</h3><p>Que cambien condiciones o remuneraciones de todos.</p></div></div>
+      <div class="card row1 seq">${ico('doc')}<div><h3>Negociación colectiva</h3><p>Proyecto de contrato, última oferta y huelga.</p></div></div>
+      <div class="card row1 seq">${ico('scale')}<div><h3>Acciones judiciales</h3><p>En representación de todos los socios.</p></div></div>
+      <div class="card row1 seq">${ico('money')}<div><h3>Gastos mayores</h3><p>No presupuestados o sobre 10 UF.</p></div></div>
+    </div>
+    <div class="note seq"><b>Hoy</b> no existen límites de este tipo. <b>Urgencias:</b> el directorio, por mayoría absoluta, podrá adoptar la medida indispensable, que la asamblea debe ratificar dentro de 15 días.</div>`}),
+  T.cards({ch:3, art:'Arts. 27° y 31°', title:'Control del dinero', cols:3,
+    cards:[
+      {ic:'money', h:'Gastos mayores', p:'No presupuestados o sobre <b>10 UF</b>: aprobación previa de la asamblea.', before:'Sin monto límite.'},
+      {ic:'chart', h:'Dos rendiciones', p:'Cuenta anual y otra en julio o agosto, en asamblea y por correo.', before:'Cuenta anual y caja mensual.'},
+      {ic:'search', h:'Comisión Revisora', p:'Si tiene problemas para revisar, avisa <b>al directorio</b>; sin acuerdo, resuelve la asamblea.', before:'Avisaba a la Inspección del Trabajo.'},
+    ]}),
+  T.compare({ch:3, art:'Arts. 12°, 18° y 19°', title:'Funcionamiento del directorio',
+    rows:[
+      ['Reuniones', 'Mensuales, optativas («podrá»).', 'Mensuales <b>obligatorias</b>; se permite sesionar y votar en línea.'],
+      ['Cargos internos', 'Se reordenaban por renuncia o acuerdo de mayoría.', 'Puede <b>reestructurarlos en cualquier momento</b> por mayoría absoluta.'],
+      ['Cupo de directoras', 'Se redondeaba hacia arriba solo desde 0,5.', 'Redondeo <b>siempre hacia arriba</b>, si hay candidatas.'],
+    ]}),
+  T.cards({ch:3, art:'Art. 28°', title:'Nuevos deberes del directorio', cols:2, row1:true, cardsStyle:'gap:22px',
+    cards:[
+      {ic:'doc', h:'Información para negociar', p:'Pedirla a la empresa 90 días antes del vencimiento del contrato colectivo.'},
+      {ic:'book', h:'Documentos laborales', p:'Pedir liquidaciones, contratos y finiquitos de socios.'},
+      {ic:'shield', h:'Defensa de socios', p:'En conflictos individuales, incluidos despidos.'},
+      {ic:'megaphone', h:'Difundir el estatuto', p:'A cada nuevo socio y después de cada reforma.'},
+    ]}),
+
+  /* 5 · afiliación */
+  T.chapter(4),
+  T.steps({ch:4, art:'Art. 29°', title:'Cómo se ingresa al sindicato',
+    lead:'Con al menos <b>3 meses de antigüedad</b>, en cualquier época del año.',
+    steps:[
+      {h:'Solicitud', p:'Ficha física o electrónica, con autorización de descuento.'},
+      {h:'Entrevista opcional', p:'Solo informativa. No es requisito.'},
+      {h:'Resolución', p:'La decide el <b>directorio</b> en su sesión siguiente. Si no la trata, queda <b>aprobada</b>.'},
+    ],
+    note:'<b>Hoy:</b> resuelve la asamblea, o el directorio si la asamblea lo autoriza.'}),
+  T.cards({ch:4, art:'Arts. 29° y 30°', title:'Rechazo y calidad de socio', cols:2, row1:true, cardsStyle:'gap:22px',
+    cards:[
+      {ic:'list', h:'Rechazo solo por 4 causales', p:'Falta de requisitos, cargo incompatible, expulsión hace menos de un año o prácticas antisindicales.'},
+      {ic:'scale', h:'Siempre fundado', p:'Por escrito en 5 días; se puede reclamar ante el Tribunal del Trabajo.'},
+      {ic:'building', h:'Cargo directivo', p:'Quien asuma uno en forma permanente deja de ser socio.'},
+      {ic:'move', h:'Traslado de colegio', p:'No afecta la antigüedad como socio.'},
+    ]}),
+
+  /* 6 · faltas y sanciones */
+  T.chapter(5),
+  T.statement({ch:5, kicker:'06 · Faltas y sanciones', big:['Es el tema con <em>más cambios</em>.'],
+    mid:['Hoy el estatuto solo garantiza el derecho a ser oído. La propuesta crea un <b>sistema de faltas, sanciones y procedimiento</b>.']}),
+  T.custom({ch:5, art:'Art. 41° bis', title:'Cuatro medidas disciplinarias', body:`
+    <div class="steps" style="grid-template-columns:repeat(4,1fr);margin-top:44px">
+      <div class="step seq"><div class="n">1</div><h3>Amonestación escrita</h3><p>La aplica el directorio.</p></div>
+      <div class="step seq"><div class="n">2</div><h3>Multa</h3><p>La aplica el directorio.</p></div>
+      <div class="step seq"><div class="n">3</div><h3>Suspensión de beneficios</h3><p>Hasta 3 meses. La aplica la asamblea.</p></div>
+      <div class="step seq"><div class="n">4</div><h3>Expulsión</h3><p>La asamblea, por mayoría absoluta de los socios.</p></div>
+    </div>
+    <div class="note seq teal">Salvo la expulsión, <b>ninguna medida quita el derecho a voto</b> ni la representación en la negociación colectiva.</div>`}),
+  T.custom({ch:5, art:'Art. 41° ter', title:'Tres tipos de faltas', hold:2.5, body:`
+    <div class="cols3">
+      <div class="col seq"><div class="lv" style="background:#EEF4E6;color:#4f7330">Leves</div>
+        <ul style="color:#4f7330"><li><span style="color:#3a3a39">Incumplir deberes básicos: conocer el estatuto, asistir, cooperar, firmar el registro.</span></li></ul>
+        <div class="sx"><b>SANCIÓN · EN UN AÑO</b>1.ª amonestación · 2.ª multa · 3.ª suspensión</div></div>
+      <div class="col seq"><div class="lv" style="background:#FFF3C8;color:#8a6a00">Graves</div>
+        <ul style="color:#b08900"><li><span style="color:#3a3a39">No acatar decisiones del sindicato.</span></li>
+        <li><span style="color:#3a3a39">Ofender gravemente a directores o socios.</span></li>
+        <li><span style="color:#3a3a39">Difundir acusaciones injustificadas o que dañen la honra del sindicato o sus dirigentes.</span></li>
+        <li><span style="color:#3a3a39">Romper la reserva de las asambleas.</span></li></ul>
+        <div class="sx"><b>SANCIÓN</b>Multa o suspensión</div></div>
+      <div class="col seq"><div class="lv" style="background:#FBE3DA;color:#a8452a">Gravísimas</div>
+        <ul style="color:#c0573a"><li><span style="color:#3a3a39">Revelar información reservada al empleador o a terceros.</span></li>
+        <li><span style="color:#3a3a39">Apropiarse de fondos del sindicato.</span></li>
+        <li><span style="color:#3a3a39">Agresión física.</span></li>
+        <li><span style="color:#3a3a39">Cuarta falta leve.</span></li></ul>
+        <div class="sx"><b>SANCIÓN</b>Puede ir directo a expulsión</div></div>
+    </div>
+    <div class="note seq teal"><b>No es falta</b> criticar la gestión del directorio ni denunciar ante la Dirección del Trabajo o los tribunales.</div>`}),
+  T.steps({ch:5, art:'Art. 41° quáter', title:'Procedimiento antes de sancionar',
+    steps:[
+      {h:'Notificación', p:'Cargos por escrito, al correo registrado.'},
+      {h:'Descargos', days:'5 días hábiles', p:'El socio presenta su defensa y pruebas.'},
+      {h:'Resolución', days:'10 días hábiles', p:'Resolución fundada del directorio o de la asamblea, según la medida.'},
+      {h:'Reconsideración', days:'5 días hábiles', p:'Ante la asamblea. Mientras tanto, la medida no se aplica.'},
+    ]}),
+  T.custom({ch:5, art:'Art. 41° quinquies', title:'Inasistencias injustificadas a asambleas', hold:2.5, body:`
+    <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:44px;margin-top:36px">
+      <div>
+        <div class="tr seq"><div class="i">1</div><div class="d">Primera inasistencia<small>en el año calendario</small></div><div class="s">$20.000</div></div>
+        <div class="tr seq"><div class="i">2</div><div class="d">Segunda, no consecutiva</div><div class="s">$40.000</div></div>
+        <div class="tr seq"><div class="i">2</div><div class="d">Segunda, consecutiva</div><div class="s">$50.000</div></div>
+        <div class="tr seq"><div class="i">3</div><div class="d">Tercera en el año</div><div class="s x">Expulsión</div></div>
+      </div>
+      <div>
+        <div class="card seq" style="padding:28px 32px">
+          <h3 style="font-size:30px">Causas justificadas</h3>
+          <p style="font-size:25px">Licencia médica, razones laborales, estudios, emergencias u otras que califique el directorio, como labores de cuidado.</p>
+          <div class="before" style="font-size:25px;color:var(--ink)"><b style="color:var(--teal)">PLAZO</b>Hasta <strong>una semana</strong> después.</div>
+        </div>
+        <div class="note seq" style="margin-top:22px;font-size:24px"><b>Hoy:</b> multa de $10.000, justificando antes de la asamblea.</div>
+      </div>
+    </div>
+    <div class="note seq teal" style="margin-top:22px;font-size:25px">La expulsión <b>no es automática</b>: requiere procedimiento y el voto de la mayoría absoluta de los socios.</div>`}),
+  T.compare({ch:5, art:'Arts. 43° a 46°', title:'Multa general y expulsión',
+    rows:[
+      ['Multa general', '$10.000, reajustable.', 'Se mantiene en <b>$10.000</b>.'],
+      ['Expulsión', 'Procede «<b>como medida extrema</b>».', 'Se elimina esa frase. Procede especialmente por faltas gravísimas, graves reiteradas o tercera inasistencia.'],
+    ]}),
+
+  /* 7 · otros */
+  T.chapter(6),
+  T.cards({ch:6, title:'Otros cambios', cols:3, cardsStyle:'gap:22px;margin-top:40px',
+    cards:[
+      {ic:'users', h:'Lenguaje inclusivo', p:'El masculino se entiende referido a mujeres y hombres.'},
+      {ic:'pen', h:'Redacción y orden', p:'Correcciones de gramática, numeración y remisiones.'},
+      {ic:'lock', h:'Datos personales', p:'Resguardo de los datos de los socios (Ley 19.628).'},
+      {ic:'db', h:'Registro de socios', p:'Físico o digital, revisado cada semestre.'},
+      {ic:'vote', h:'Comisión Electoral', p:'Conduce las censuras; integración mixta.'},
+      {ic:'building', h:'Disolución', p:'Su votación requiere ministro de fe.'},
+    ]}),
+
+  /* resumen */
+  T.custom({ch:null, hold:2.5, body:`
+    <div class="kicker seq">En síntesis</div>
+    <h2 class="seq">La propuesta…</h2>
+    <div class="sum">
+      <div class="it seq"><div class="d" style="background:var(--teal)"></div><p>Sube la cuota a <b>$5.000 más IPC</b> y acorta los plazos por deuda.</p></div>
+      <div class="it seq"><div class="d" style="background:var(--green)"></div><p>Crea un <b>sistema de faltas y sanciones</b>, con multas por inasistencia.</p></div>
+      <div class="it seq"><div class="d" style="background:var(--yellow)"></div><p>Pone <b>límites al presidente</b> y más control sobre el dinero.</p></div>
+      <div class="it seq"><div class="d" style="background:var(--orange)"></div><p>Deja la <b>afiliación en manos del directorio</b>, con causales cerradas de rechazo.</p></div>
+      <div class="it seq"><div class="d" style="background:var(--teal-d)"></div><p>Formaliza la <b>participación digital</b>: correo oficial, asambleas híbridas y voto electrónico.</p></div>
+    </div>`}),
+
+  T.cards({ch:null, kicker:'Antes de votar', title:'Para decidir con información', cols:2, row1:true, cardsStyle:'gap:22px;margin-top:40px', hold:2.5,
+    cards:[
+      {ic:'book', h:'Lee el texto completo', p:'Lo que se vota es el texto de la propuesta, no este resumen.'},
+      {ic:'chat', h:'Lleva tus dudas a la asamblea', p:'Es el espacio para preguntar y proponer.'},
+      {ic:'check', h:'Recuerda la mayoría', p:'Más de la mitad de todos los socios al día.'},
+      {ic:'lock', h:'Tu voto es secreto', p:'Personal, ante ministro de fe o por voto electrónico autorizado.'},
+    ]}),
+
+  T.custom({ch:null, hold:4, body:`
+    <div class="center" style="align-items:center;text-align:center">
+      <img class="seq" src="assets/logo-sindicato.png" style="width:330px;margin-bottom:56px">
+      <div class="big seq" style="font-size:80px">Cualquiera sea tu decisión,<br><em>que sea informada.</em></div>
+      <div class="mid seq" style="font-size:32px;margin-top:40px">Sindicato de Empresa N°1 Fundación Belén Educa</div>
+    </div>
+    <div class="src seq" style="text-align:center">Fuentes: propuesta de reforma (texto de noviembre 2026), estatuto vigente (2023) y presentación de la asamblea del 7 de noviembre.</div>`}),
+];
+
+/* ---------- motor de animación ---------- */
+const WPS = 3.4;          // velocidad de lectura (palabras por segundo)
+const FADE = 0.5;         // salida de escena
+const IN = 0.7;           // entrada de cada elemento
+const root = document.getElementById('scenes');
+const cnt = t => (t||'').trim().split(/\s+/).filter(Boolean).length;
+// las etiquetas (kicker, rótulos) se miran, no se leen: no cuentan para el tiempo
+const LABELS = '.kicker,.hd,.tg,.n,.lv,.cap,.l,.badge,.days,.sx b,.i';
+const words = el => cnt(el.innerText) - [...el.querySelectorAll(LABELS)].reduce((a,x)=>a+cnt(x.innerText),0) - (el.matches(LABELS)?cnt(el.innerText):0) + (el.matches(LABELS)?1:0);
+let timeline = [], TOTAL = 0;
+
+function build(){
+  let t = 0;
+  S.forEach((sc, i) => {
+    const el = document.createElement('div');
+    el.className = 'scene'; el.innerHTML = sc.html; root.appendChild(el);
+    el.style.display = 'flex';
+    let d = 0.35, end = 0, tot = 0;
+    const seqs = [...el.querySelectorAll('.seq')];
+    seqs.forEach(s => { const w = Math.max(0, words(s)); tot += w; s.dataset.d = d;
+      end = Math.max(end, d + IN + w / WPS); d += 0.4 + Math.min(2.4, 0.55 * w / WPS); });
+    // dots grid
+    el.querySelectorAll('[data-type=dots]').forEach(g => { for (let k=0;k<+g.dataset.total;k++) g.appendChild(document.createElement('i')); });
+    const dur = Math.max(sc.chap ? 3.6 : 5, Math.max(end, 0.8 + tot / WPS) + (sc.hold ?? 1.3));
+    el.style.display = 'none';
+    timeline.push({el, start:t, dur, ch:sc.ch, chap:sc.chap, seqs});
+    t += dur + FADE;
+  });
+  TOTAL = t;
+  // footer bars
+  const bars = document.querySelector('#foot .bars');
+  CH.forEach(() => { const b=document.createElement('div'); b.className='bar'; b.innerHTML='<i></i>'; bars.appendChild(b); });
+  // background diamonds
+  const bg = document.getElementById('bg');
+  [['#4495A2',520,1640,-120,.07],['#7FA756',380,1500,760,.07],['#F9D448',300,-120,860,.10],['#4495A2',200,90,-60,.06]].forEach(([c,s,x,y,o])=>{
+    const d=document.createElement('div'); d.className='dia';
+    Object.assign(d.style,{width:s+'px',height:s+'px',left:x+'px',top:y+'px',background:c,opacity:o,borderRadius:(s*.06)+'px'});
+    d.dataset.base = JSON.stringify([x,y]); bg.appendChild(d);
+  });
+  // chapter range per chapter (for footer fill)
+  window.__chRanges = CH.map((_,c)=>{ const sc = timeline.filter(s=>s.ch===c); return [sc[0].start, sc[sc.length-1].start+sc[sc.length-1].dur+FADE]; });
+}
+
+const ease = p => 1 - Math.pow(1 - p, 3);
+const clamp = (v,a=0,b=1) => Math.max(a, Math.min(b, v));
+const fmt = n => '$' + Math.round(n).toLocaleString('es-CL');
+
+function renderAt(T){
+  let cur = null;
+  timeline.forEach(s => {
+    const local = T - s.start;
+    const vis = local >= 0 && local < s.dur + FADE;
+    s.el.style.display = vis ? 'flex' : 'none';
+    if (!vis) return;
+    cur = s;
+    const out = local > s.dur ? ease(clamp((local - s.dur)/FADE)) : 0;
+    s.el.style.opacity = 1 - out;
+    s.el.style.transform = `translateY(${-out*18}px)`;
+    s.seqs.forEach(e => {
+      const p = ease(clamp((local - (+e.dataset.d)) / IN));
+      e.style.opacity = p;
+      e.style.transform = `translateY(${(1-p)*34}px)`;
+    });
+    s.el.querySelectorAll('[data-type=count]').forEach(e => {
+      const d = +e.closest('.seq').dataset.d + 0.9;
+      const p = ease(clamp((local - d)/1.6));
+      e.textContent = fmt(+e.dataset.from + (+e.dataset.to - +e.dataset.from) * p);
+    });
+    s.el.querySelectorAll('[data-type=strike]').forEach(e => {
+      const d = +e.closest('.seq').dataset.d + 0.6;
+      e.style.setProperty('--s', ease(clamp((local - d)/0.6)));
+    });
+    s.el.querySelectorAll('[data-type=dots]').forEach(g => {
+      const d = +g.closest('.seq').dataset.d + 0.6;
+      const n = Math.floor(+g.dataset.on * ease(clamp((local - d)/2.6)));
+      [...g.children].forEach((c,k) => c.className = k < n ? 'on' : '');
+    });
+    const cd = s.el.querySelector('#coverDias');
+    if (cd && !cd.childElementCount) {
+      [['#4495A2',300,150,170],['#7FA756',260,60,540],['#F9D448',250,330,600]].forEach(([c,sz,x,y])=>{
+        const d=document.createElement('div'); d.className='dia';
+        Object.assign(d.style,{width:sz+'px',height:sz+'px',left:x+'px',top:y+'px',background:c,borderRadius:'14px'}); cd.appendChild(d);
+      });
+    }
+    if (cd) [...cd.children].forEach((d,k)=>{
+      const p = ease(clamp((local - 0.1 - k*0.25)/1.1));
+      d.style.opacity = p;
+      d.style.transform = `rotate(${45 + (1-p)*-60 + Math.sin((T+k)*0.5)*2}deg) scale(${0.6+0.4*p})`;
+    });
+  });
+  // background drift
+  [...document.querySelectorAll('#bg .dia')].forEach((d,k) => {
+    const [x,y] = JSON.parse(d.dataset.base);
+    d.style.transform = `translate(${Math.sin(T*0.06+k)*30}px, ${Math.cos(T*0.05+k*2)*24}px) rotate(${45 + Math.sin(T*0.04+k)*6}deg)`;
+  });
+  document.getElementById('bg').style.opacity = (cur && cur.el.querySelector('.cover')) ? 0 : 1;
+  // footer
+  const foot = document.getElementById('foot');
+  const showFoot = cur && cur.ch !== null && cur.ch !== undefined;
+  let fo = 0;
+  if (showFoot) { const l = T - cur.start; fo = clamp(l/0.5) * (l > cur.dur ? 1 - clamp((l-cur.dur)/FADE) : 1);
+    // keep footer steady between consecutive scenes of the same chapter
+    const idx = timeline.indexOf(cur), prev = timeline[idx-1], next = timeline[idx+1];
+    const l2 = T - cur.start;
+    if (prev && prev.ch === cur.ch && l2 < 0.5) fo = 1;
+    if (next && next.ch === cur.ch && l2 > cur.dur) fo = 1;
+  }
+  foot.style.opacity = fo;
+  if (showFoot) {
+    foot.querySelector('.lbl').innerHTML = `<span>${cur.ch+1}/${CH.length}</span> · ${CH[cur.ch]}`;
+    [...foot.querySelectorAll('.bar i')].forEach((b,c) => {
+      const [a,z] = window.__chRanges[c];
+      b.style.width = (clamp((T-a)/(z-a))*100) + '%';
+    });
+  }
+}
+
+window.__ready = document.fonts.ready.then(() => Promise.all([...document.images].map(im => im.complete ? 1 : new Promise(r => im.onload = r)))).then(() => {
+  build();
+  window.TOTAL = TOTAL;
+  window.renderAt = renderAt;
+  window.timeline = timeline.map(s => ({start:s.start, dur:s.dur, ch:s.ch}));
+  const q = new URLSearchParams(location.search);
+  renderAt(q.has('t') ? +q.get('t') : 0);
+  return TOTAL;
+});
+</script>
+</body>
+</html>
