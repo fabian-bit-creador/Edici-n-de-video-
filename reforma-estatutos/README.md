@@ -10,7 +10,7 @@ de junio («una reforma de todos») y anuncia la **votación electrónica del ju
 10 de diciembre** (revisar el correo).
 
 - Formato: 1920×1080, 30 fps, H.264 + música de fondo suave (sintetizada, libre de derechos).
-- Duración: ~6 min 50 s.
+- Duración: ~6 min 55 s.
 - Archivo final: `salida/reforma-estatutos-2026.mp4`
 
 ## Identidad visual
@@ -24,8 +24,9 @@ de junio («una reforma de todos») y anuncia la **votación electrónica del ju
 ## Fuentes usadas
 
 1. *Propuesta de reforma de estatutos 2026* (texto final, 6 de noviembre de 2026).
-2. *Estatutos vigentes* (reforma del 04-10-2023): resumen legible del sitio web del
-   sindicato (sindicato-fbe.netlify.app), porque la copia timbrada es un escaneo.
+2. *Estatutos vigentes* (reforma del 04-10-2023, copia timbrada): cada dato de la
+   columna «Hoy» se contrastó con el texto del estatuto (fotos legibles de sus
+   páginas) y con el resumen del sitio web del sindicato.
 3. *Reforma estatutos 2026: qué cambia* (comparativo del 26 de octubre).
 4. Presentación y acta de la III Asamblea (7 de noviembre de 2026).
 

@@ -86,7 +86,7 @@ h2 .serif{color:var(--acc-t);font-size:1.12em}
 .chap .num{font-size:330px;font-weight:900;line-height:.8;color:transparent;-webkit-text-stroke:5px var(--acc);letter-spacing:-.05em}
 .chap .k{font-size:26px;font-weight:800;letter-spacing:.2em;color:var(--acc);text-transform:uppercase;margin-bottom:24px}
 .chap .ttl{font-size:104px;font-weight:900;line-height:1;letter-spacing:-.03em;max-width:1050px}
-.chap .what{font-size:36px;color:#c9d6e6;margin-top:30px;line-height:1.4;max-width:980px}
+.chap .what{font-size:36px;color:#c9d6e6;margin-top:30px;line-height:1.4;max-width:860px}
 .chap .what b{color:#fff}
 .bighand{position:absolute;right:120px;bottom:0;height:820px;transform-origin:50% 100%}
 .chapband{position:absolute;left:0;right:0;bottom:0;height:16px;background:var(--acc);transform-origin:left}
@@ -431,7 +431,7 @@ const S = [
   T.cards({ch:3, art:'Arts. 27° y 31°', title:'Control del dinero', cols:3,
     cards:[
       {ic:'money', h:'Gastos mayores', p:'No presupuestados o sobre <b>10 UF</b>: aprobación previa de la asamblea.', before:'Sin monto límite.'},
-      {ic:'chart', h:'Dos rendiciones', p:'Cuenta anual y otra en julio o agosto, en asamblea y por correo.', before:'Cuenta anual.'},
+      {ic:'chart', h:'Dos rendiciones', p:'Cuenta anual y otra en julio o agosto, en asamblea y por correo.', before:'Cuenta anual y estado de caja mensual.'},
       {ic:'search', h:'Comisión Revisora', p:'Si tiene problemas para revisar, avisa <b>al directorio</b>; sin acuerdo, resuelve la asamblea.', before:'Avisaba a la Inspección del Trabajo.'},
     ]}),
   T.compare({ch:3, art:'Arts. 12°, 18°, 19° y 28°', title:'Funcionamiento del directorio',
@@ -440,23 +440,19 @@ const S = [
       ['Cargos internos', 'Se reordenan por renuncia o acuerdo.', 'Puede <b>reestructurarlos</b> por mayoría absoluta.'],
       ['Cupo de directoras', 'Redondeo hacia arriba desde 0,5.', 'Redondeo <b>siempre hacia arriba</b>, si hay candidatas.'],
     ],
-    note:'<b>Nuevos deberes:</b> pedir información a la empresa 90 días antes de negociar, defender a socios en conflictos individuales y difundir el estatuto.'}),
+    note:'<b>Deberes que se precisan:</b> pedir la información para negociar <b>90 días</b> antes del vencimiento del contrato, defender a socios en conflictos individuales y difundir el estatuto.'}),
 
   /* 5 · afiliación */
   T.chapter(4),
-  T.custom({ch:4, art:'Arts. 29° y 30°', title:'Cómo se ingresa al sindicato', hold:2, body:`
-    <div class="cmp seq"><div></div><div class="hd h">Hoy · estatuto vigente</div><div class="hd p">Propuesta</div></div>
-    <div class="cmp" style="margin-top:14px">
-      <div class="row seq"><div class="cell t">Quién resuelve</div><div class="cell h">La asamblea, o el directorio si ella lo autoriza.</div><div class="cell p">El <b>directorio</b>, en su sesión siguiente. Si no la trata, queda <b>aprobada</b>.</div></div>
-    </div>
-    <div class="cards" style="grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px">
-      <div class="card seq">${ico('list')}<h3>4 causales de rechazo</h3><p>Falta de requisitos, cargo incompatible, expulsión reciente o prácticas antisindicales.</p></div>
-      <div class="card seq">${ico('scale')}<h3>Siempre fundado</h3><p>Por escrito en 5 días; se puede reclamar ante el Tribunal del Trabajo.</p></div>
-      <div class="card seq">${ico('building')}<h3>Cargo directivo</h3><p>Quien asuma uno en forma permanente deja de ser socio.</p></div>
-    </div>`}),
+  T.compare({ch:4, art:'Arts. 29° y 30°', title:'Cómo se ingresa al sindicato', hold:2,
+    rows:[
+      ['Quién resuelve', 'La asamblea, o el directorio si ella lo autoriza.', 'El <b>directorio</b>, en su sesión siguiente. Si no la trata, queda <b>aprobada</b>.'],
+      ['Rechazo', 'Por causa objetiva y fundada, avisando en 5 días; reclamable ante el Tribunal.', 'Solo por <b>4 causales</b>: falta de requisitos, cargo incompatible, expulsión reciente o prácticas antisindicales. Se mantienen el aviso y el reclamo.'],
+      ['Cargo directivo', 'No puede afiliarse quien tenga cargo directivo.', 'Además, quien asuma uno en forma permanente <b>deja de ser socio</b>.'],
+    ]}),
 
   /* 6 · faltas y sanciones */
-  T.chapter(5, 'Es el tema con <b>más cambios</b>. Hoy el estatuto solo garantiza el derecho a ser oído; la propuesta crea un <b>sistema de faltas, sanciones y procedimiento</b>.'),
+  T.chapter(5, 'Es el tema con <b>más cambios</b>. Hoy hay multas, suspensión y expulsión, con derecho a ser oído. La propuesta crea un <b>sistema de faltas, sanciones y procedimiento con plazos</b>.'),
   T.custom({ch:5, art:'Art. 41° bis', title:'Cuatro medidas disciplinarias', body:`
     <div class="steps" style="grid-template-columns:repeat(4,1fr);margin-top:44px">
       <div class="step seq"><div class="n">1</div><h3>Amonestación escrita</h3><p>La aplica el directorio.</p></div>
@@ -505,7 +501,7 @@ const S = [
           <p style="font-size:25px">Licencia médica, razones laborales, estudios, emergencias u otras que califique el directorio, como labores de cuidado.</p>
           <div class="before" style="font-size:25px;color:var(--ink)"><b style="color:var(--acc-t)">PLAZO</b>Hasta <strong>una semana</strong> después.</div>
         </div>
-        <div class="note seq" style="margin-top:22px;font-size:24px"><b>Hoy:</b> multa de $10.000.</div>
+        <div class="note seq" style="margin-top:22px;font-size:24px"><b>Hoy:</b> multa de $10.000, justificando antes de la asamblea.</div>
       </div>
     </div>
     <div class="note seq acc" style="margin-top:22px;font-size:25px">La expulsión <b>no es automática</b>: requiere procedimiento y el voto de la mayoría absoluta de los socios.</div>`}),
@@ -551,7 +547,7 @@ const S = [
       <div class="seq" style="margin-bottom:50px">${logoA(330)}</div>
       <div class="big seq" style="font-size:82px">Cualquiera sea tu decisión,<br><span class="serif" style="color:var(--blue)">que sea informada.</span></div>
     </div>
-    <div class="src seq" style="text-align:center">Fuentes: propuesta de reforma (texto de noviembre 2026), estatuto vigente (2023), sitio web del sindicato y actas de asamblea.</div>`}),
+    <div class="src seq" style="text-align:center">Fuentes: propuesta de reforma (texto de noviembre 2026), estatuto vigente (reforma del 4 de octubre de 2023) y actas de asamblea.</div>`}),
 ];
 
 /* ---------- motor de animación ---------- */
